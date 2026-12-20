@@ -1,0 +1,17 @@
+{
+  "workshop_grenade": {
+    "output": "ex_grenade",
+    "scrap": 30,
+    "materials": [{"ids": ["ac_reagent_pouch", "ac_reagent_case"], "count": 1}]
+  },
+  "workshop_pipe_bomb": {
+    "output": "ex_pipe_bomb",
+    "scrap": 35,
+    "materials": [{"ids": ["ac_nitrate_jar"], "count": 1}]
+  },
+  "workshop_dynamite": {
+    "output": "ex_dynamite",
+    "scrap": 45,
+    "materials": [{"ids": ["ac_powder_can"], "count": 1}]
+  }
+}

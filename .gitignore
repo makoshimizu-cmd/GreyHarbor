@@ -1,0 +1,20 @@
+# Godot 4.x cache / generated files
+.godot/
+/android/build/
+/android/assetPackInstallTime/
+export.cfg
+
+# Godot temporary files
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Debug keystore (contains a private key; regenerate locally if needed)
+android_debug.keystore
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp

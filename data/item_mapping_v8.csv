@@ -1,0 +1,204 @@
+﻿item_id,chinese_name,english_name,category,category_source,icon_type,icon_ref,grid_occupancy,shape_source
+ac_ammo_belt,弹药带,Ammo Belt,配件,ID前缀,独立图标,ac_ammo_belt,3格 ###,精确(存档)
+ac_ammo_case,弹药盒,Ammo Case,配件,ID前缀,独立图标,ac_ammo_case,4格 ##/##,精确(存档)
+ac_ap_pack,穿甲弹包,AP Rounds Pack,配件,ID前缀,独立图标,ac_ap_pack,2格 ##,精确(存档)
+ac_ap_round,穿甲弹,AP Round,配件,ID前缀,独立图标,ac_ap_round,1格 #,精确(存档)
+ac_armor_plate,装甲板,Armor Plate,配件,ID前缀,独立图标,ac_armor_plate,2格 ##,精确(存档)
+ac_auto_injector,自动注射器,Auto-Injector,配件,ID前缀,独立图标,ac_auto_injector,2格 ##,精确(存档)
+ac_ballistic_pad,防弹垫,Ballistic Pad,配件,ID前缀,独立图标,ac_ballistic_pad,1格 #,精确(存档)
+ac_ballistic_panel,防弹板,Ballistic Panel,配件,ID前缀,独立图标,ac_ballistic_panel,2格 #/#,精确(存档)
+ac_ballistic_vest,防弹背心,Ballistic Vest,配件,ID前缀,独立图标,ac_ballistic_vest,3格 ###,精确(存档)
+ac_barbed_wire,带刺铁丝,Barbed Wire,配件,ID前缀,独立图标,ac_barbed_wire,2格 #/#,精确(存档)
+ac_big_whetstone,大型磨刀石,Large Whetstone,配件,ID前缀,独立图标,ac_big_whetstone,3格 ###,精确(存档)
+ac_bloody_bandana,破旧头巾,Worn Bandana,配件,ID前缀,独立图标,ac_bloody_bandana,3格 #./##,精确(存档)
+ac_boot_spikes,靴钉,Boot Spikes,配件,ID前缀,独立图标,ac_boot_spikes,1格 #,精确(存档)
+ac_brass_bag,弹壳回收袋,Brass Catcher Bag,配件,ID前缀,独立图标,ac_brass_bag,2格 #/#,精确
+ac_breaching_round,破门弹,Breaching Round,配件,ID前缀,独立图标,ac_breaching_round,4格 ##/##,精确(存档)
+ac_chain_belt,链条腰带,Chain Belt,配件,ID前缀,独立图标,ac_chain_belt,2格 ##,精确(存档)
+ac_combat_harness,战术背带,Combat Harness,配件,ID前缀,独立图标,ac_combat_harness,2格 #/#,精确(存档)
+ac_dot_sight,红点瞄准镜,Red Dot Sight,配件,ID前缀,独立图标,ac_dot_sight,2格 ##,精确(存档)
+ac_drain_rack,金属沥水架,Metal Dish Rack,配件,ID前缀,独立图标,ac_drain_rack,3格 #/#/#,精确(存档)
+ac_drum_mag,弹鼓,Drum Magazine,配件,ID前缀,独立图标,ac_drum_mag,3格 ###,精确(存档)
+ac_dual_holster,双枪套,Dual Holster,配件,ID前缀,独立图标,ac_dual_holster,2格 ##,精确(存档)
+ac_e_detonator,电子雷管,Electronic Detonator,配件,ID前缀,独立图标,ac_e_detonator,2格 #/#,精确(存档)
+ac_energy_drink,能量饮料,Energy Drink,配件,ID前缀,共用类别图标,,—,
+ac_fire_helmet,消防头盔,Firefighter Helmet,配件,ID前缀,独立图标,ac_fire_helmet,2格 ##,精确(存档)
+ac_first_aid_kit,急救包,First Aid Kit,配件,ID前缀,独立图标,ac_first_aid_kit,4格 ##/##,精确(存档)
+ac_followup_strike,追击,Follow-Up Strike,配件,ID前缀,共用类别图标,,—,
+ac_fuse_cord,导火索,Fuse Cord,配件,ID前缀,独立图标,ac_fuse_cord,2格 #/#,精确(存档)
+ac_gouging_blade,剜刃,Gouging Blade,配件,ID前缀,共用类别图标,,—,
+ac_grip_tape,防滑胶带,Grip Tape,配件,ID前缀,独立图标,ac_grip_tape,1格 #,精确(存档)
+ac_gun_oil,枪油,Gun Oil,配件,ID前缀,独立图标,ac_gun_oil,2格 #/#,精确(存档)
+ac_gun_toolkit,枪械工具包,Gun Toolkit,配件,ID前缀,独立图标,ac_gun_toolkit,3格 #/#/#,精确(存档)
+ac_hand_siren,手持警报器,Handheld Siren,配件,ID前缀,独立图标,ac_hand_siren,4格 .#./###,精确(存档)
+ac_high_power_laser,高功率激光模块,High-Power Laser Module,配件,ID前缀,独立图标,ac_high_power_laser,2格 #/#,精确(存档)
+ac_high_scope,高倍瞄准镜,High-Magnification Scope,配件,ID前缀,独立图标,ac_high_scope,3格 ##/#.,精确(存档)
+ac_hotload_mag,强装弹匣,Hot-Load Magazine,配件,ID前缀,独立图标,ac_hotload_mag,3格 #/#/#,精确(存档)
+ac_incendiary_mag,燃烧弹弹匣,Incendiary Magazine,配件,ID前缀,独立图标,ac_incendiary_mag,2格 ##,精确(存档)
+ac_iron_apron,铁板围裙,Iron Plate Apron,配件,ID前缀,独立图标,ac_iron_apron,4格 ##/##,精确(存档)
+ac_iron_sight,机械瞄具,Iron Sights,配件,ID前缀,独立图标,ac_iron_sight,3格 #./##,精确(存档)
+ac_kill_counter,击杀计数器,Kill Counter,配件,ID前缀,独立图标,ac_kill_counter,2格 #/#,精确(存档)
+ac_knuckle_wrap,缠手绷带,Knuckle Wraps,配件,ID前缀,独立图标,ac_knuckle_wrap,2格 ##,精确(存档)
+ac_laser_pointer,激光笔,Laser Pointer,配件,ID前缀,独立图标,ac_laser_pointer,1格 #,精确(存档)
+ac_laser_sight,激光瞄准器,Laser Sight,配件,ID前缀,独立图标,ac_laser_sight,2格 #/#,精确(存档)
+ac_light_chest_rig,轻型胸挂,Light Chest Rig,配件,ID前缀,独立图标,ac_light_chest_rig,3格 #./##,精确(存档)
+ac_long_barrel,长枪管,Long Barrel,配件,ID前缀,独立图标,ac_long_barrel,4格 ####,精确(存档)
+ac_luxury_watch,高级手表,Luxury Watch,配件,ID前缀,独立图标,ac_luxury_watch,2格 ##,精确(存档)
+ac_mag_belt,弹匣腰带,Magazine Belt,配件,ID前缀,独立图标,ac_mag_belt,3格 #/#/#,精确
+ac_mag_case,备用弹匣盒,Spare Mag Case,配件,ID前缀,独立图标,ac_mag_case,2格 ##,精确(存档)
+ac_maint_mat,保养垫,Maintenance Mat,配件,ID前缀,独立图标,ac_maint_mat,4格 .#./###,精确(存档)
+ac_match_barrel,竞赛枪管,Match Barrel,配件,ID前缀,独立图标,ac_match_barrel,2格 ##,精确(存档)
+ac_medical_stim,医用兴奋剂,Medical Stim,配件,ID前缀,独立图标,ac_medical_stim,2格 ##,精确(存档)
+ac_megaphone,手持扩音器,Handheld Megaphone,配件,ID前缀,独立图标,ac_megaphone,2格 ##,
+ac_muzzle_brake,枪口制退器,Muzzle Brake,配件,ID前缀,独立图标,ac_muzzle_brake,1格 #,
+ac_nitrate_jar,硝酸盐罐,Nitrate Jar,配件,ID前缀,独立图标,ac_nitrate_jar,2格 ##,精确(存档)
+ac_pot_holder,隔热手套,Pot Holder,配件,ID前缀,独立图标,ac_pot_holder,2格 ##,精确(存档)
+ac_powder_can,火药罐,Powder Can,配件,ID前缀,独立图标,ac_powder_can,2格 ##,精确(存档)
+ac_powder_pouch,火药袋,Powder Pouch,配件,ID前缀,独立图标,ac_powder_pouch,1格 #,精确(存档)
+ac_protect_gloves,防护手套,Protective Gloves,配件,ID前缀,独立图标,ac_protect_gloves,2格 ##,精确(存档)
+ac_quick_holster,快拔枪套,Quick Holster,配件,ID前缀,独立图标,ac_quick_holster,1格 #,精确(存档)
+ac_quick_mag_pouch,快取弹匣袋,Quick Mag Pouch,配件,ID前缀,独立图标,ac_quick_mag_pouch,2格 ##,精确(存档)
+ac_quick_sheath,快拔刀鞘,Quick Sheath,配件,ID前缀,独立图标,ac_quick_sheath,2格 #/#,精确(存档)
+ac_quickdraw_strap,快拔背带,Quick-Draw Strap,配件,ID前缀,独立图标,ac_quickdraw_strap,2格 #/#,精确(存档)
+ac_rangefinder,测距仪,Rangefinder,配件,ID前缀,独立图标,ac_rangefinder,2格 #/#,精确(存档)
+ac_ration_pouch,口粮袋,Ration Pouch,配件,ID前缀,共用类别图标,,—,
+ac_reagent_case,试剂盒,Reagent Case,配件,ID前缀,独立图标,ac_reagent_case,3格 ###,精确(存档)
+ac_reagent_pouch,试剂袋,Reagent Pouch,配件,ID前缀,独立图标,ac_reagent_pouch,2格 ##,精确(存档)
+ac_recoil_pad,后坐力垫,Recoil Pad,配件,ID前缀,独立图标,ac_recoil_pad,2格 #/#,精确(存档)
+ac_reinforced_buckle,加固扣具,Reinforced Buckle,配件,ID前缀,独立图标,ac_reinforced_buckle,2格 ##,精确(存档)
+ac_reinforced_stock,强化枪托,Reinforced Stock,配件,ID前缀,独立图标,ac_reinforced_stock,2格 ##,精确(存档)
+ac_rescue_chain,救援链,Rescue Chain,配件,ID前缀,独立图标,ac_rescue_chain,3格 ###,精确(存档)
+ac_rescue_harness,救援安全带,Rescue Harness,配件,ID前缀,独立图标,ac_rescue_harness,3格 ###,精确(存档)
+ac_rescue_light,救援灯,Rescue Light,配件,ID前缀,独立图标,ac_rescue_light,2格 #/#,精确(存档)
+ac_riot_shield,防暴盾,Riot Shield,配件,ID前缀,独立图标,ac_riot_shield,3格 ###,精确(存档)
+ac_sandbag,沙袋,Sandbag,配件,ID前缀,独立图标,ac_sandbag,4格 ##/##,精确(存档)
+ac_saw_blade,锯片,Saw Blade,配件,ID前缀,共用类别图标,,—,
+ac_shooting_gloves,射击手套,Shooting Gloves,配件,ID前缀,独立图标,ac_shooting_gloves,2格 ##,精确(存档)
+ac_shooting_goggles,射击护目镜,Shooting Goggles,配件,ID前缀,独立图标,ac_shooting_goggles,4格 ##./.##,精确(存档)
+ac_short_barrel,短枪管,Short Barrel,配件,ID前缀,独立图标,ac_short_barrel,2格 #/#,精确(存档)
+ac_shot_counter,射击计数器,Shot Counter,配件,ID前缀,独立图标,ac_shot_counter,1格 #,精确(存档)
+ac_shoulder_guard,护肩,Shoulder Guard,配件,ID前缀,独立图标,ac_shoulder_guard,1格 #,精确(存档)
+ac_spare_mag,备用弹匣,Spare Magazine,配件,ID前缀,独立图标,ac_spare_mag,1格 #,
+ac_spare_mag_set,备用弹匣组,Spare Magazine Set,配件,ID前缀,独立图标,ac_spare_mag_set,3格 #./##,精确(存档)
+ac_speed_loader,快速装弹器,Speedloader,配件,ID前缀,独立图标,ac_speed_loader,3格 #./##,精确(存档)
+ac_spike_brace,一捆钉子,Bundle of Nails,配件,ID前缀,独立图标,ac_spike_brace,2格 ##,精确(存档)
+ac_spike_guard,尖刺护具,Spike Guard,配件,ID前缀,独立图标,ac_spike_guard,2格 ##,精确(存档)
+ac_start_timer,秒表,Stopwatch,配件,ID前缀,独立图标,ac_start_timer,2格 #/#,精确(存档)
+ac_stimulant,咖啡因片,Caffeine Pills,配件,ID前缀,独立图标,ac_stimulant,1格 #,精确(存档)
+ac_tactical_belt,战术腰带,Tactical Belt,配件,ID前缀,独立图标,ac_tactical_belt,2格 #/#,精确(存档)
+ac_tactical_goggles,战术护目镜,Tactical Goggles,配件,ID前缀,独立图标,ac_tactical_goggles,3格 ###,精确(存档)
+ac_tactical_timer,战术计时器,Tactical Timer,配件,ID前缀,独立图标,ac_tactical_timer,3格 ###,精确(存档)
+ac_tenderizer_mitt,松肉锤,Meat Mallet,配件,ID前缀,独立图标,ac_tenderizer_mitt,2格 ##,精确(存档)
+ac_tool_pouch,工具袋,Tool Pouch,配件,ID前缀,独立图标,ac_tool_pouch,1格 #,精确(存档)
+ac_weapon_cleaner,武器清洁剂,Weapon Cleaner,配件,ID前缀,独立图标,ac_weapon_cleaner,2格 ##,精确(存档)
+ac_weight_grip,配重握把,Weighted Grip,配件,ID前缀,独立图标,ac_weight_grip,2格 #/#,精确(存档)
+ac_wrist_wrap,护腕绷带,Wrist Wraps,配件,ID前缀,独立图标,ac_wrist_wrap,1格 #,精确(存档)
+am_ammo_box,弹药箱,Ammo Box,弹药,ID前缀,独立图标,am_ammo_box,3格 ###,精确(存档)
+am_ammo_small,扩容弹匣,Extended Magazine,弹药,ID前缀,独立图标,am_ammo_small,1格 #,精确(存档)
+ammo,弹药箱,Ammo Box,系统资源(非物品),ID前缀,共用类别图标,,—,
+ar_bandana,头巾,Bandana,护甲/装备,ID前缀,独立图标,ar_bandana,2格 ##,精确(存档)
+ar_boots,靴子,Boots,护甲/装备,ID前缀,独立图标,ar_boots,2格 ##,精确(存档)
+ar_gloves,皮手套,Leather Gloves,护甲/装备,ID前缀,独立图标,ar_gloves,2格 ##,精确(存档)
+ar_helmet,头盔,Helmet,护甲/装备,ID前缀,独立图标,ar_helmet,2格 ##,精确(存档)
+ar_plate_armor,防暴护甲,Riot Armor,护甲/装备,ID前缀,独立图标,ar_plate_armor,5格 ###/##.,精确(存档)
+ar_supporter,护膝,Knee Pads,护甲/装备,ID前缀,独立图标,ar_supporter,2格 ##,精确(存档)
+ar_vest,防弹插板背心,Plate Carrier,护甲/装备,ID前缀,独立图标,ar_vest,4格 ##/##,精确(存档)
+armor,防具,Armor,系统资源(非物品),ID前缀,共用类别图标,,—,
+barrier,工兵铲,Trench Shovel,系统资源(非物品),ID前缀,共用类别图标,barrier_5,5格 ###/##.,精确(存档)
+charm,护身符,Lucky Charm,系统资源(非物品),ID前缀,共用类别图标,,—,
+crafted_prefix,★{0},★{0},系统资源(非物品),ID前缀,共用类别图标,,—,
+custom_prefix,改造{0},Custom {0},系统资源(非物品),ID前缀,共用类别图标,,—,
+ex_claymore,阔剑地雷,Claymore,爆炸物,ID前缀,独立图标,ex_claymore,4格 ###/#..,精确(存档)
+ex_dynamite,炸药,Dynamite,爆炸物,ID前缀,独立图标,ex_dynamite,4格 ##/##,精确(存档)
+ex_grenade,手榴弹,Grenade,爆炸物,ID前缀,独立图标,ex_grenade,2格 ##,精确(存档)
+ex_grenade_launcher,榴弹发射器,Grenade Launcher,爆炸物,ID前缀,共用类别图标,,—,
+ex_pipe_bomb,管状炸弹,Pipe Bomb,爆炸物,ID前缀,独立图标,ex_pipe_bomb,3格 ###,精确(存档)
+ex_rocket_launcher,火箭筒,Rocket Launcher,爆炸物,ID前缀,独立图标,ex_rocket_launcher,5格 ####/..#.,精确(存档)
+expand,扩展块,Expansion Piece,系统资源(非物品),ID前缀,共用类别图标,,—,
+fist,徒手,Bare Hands,系统资源(非物品),ID前缀,共用类别图标,,—,
+food,食物,Food,系统资源(非物品),ID前缀,共用类别图标,,—,
+loot_0,破烂,Junk,战利品,ID前缀,共用类别图标,,—,
+loot_1,银餐具,Silverware,战利品,ID前缀,共用类别图标,,—,
+loot_2,宝石,Gemstone,战利品,ID前缀,共用类别图标,,—,
+loot_3,金块,Gold Nugget,战利品,ID前缀,共用类别图标,,—,
+lt_diamond_necklace,钻石项链,Diamond Necklace,战利品,ID前缀,共用类别图标,,—,
+lt_gold_bar,金条,Gold Bar,战利品,ID前缀,共用类别图标,,—,
+lt_sapphire,蓝宝石,Sapphire,战利品,ID前缀,共用类别图标,,—,
+scope,瞄准镜,Scope,系统资源(非物品),ID前缀,共用类别图标,,—,
+scrap,废料,Scrap,系统资源(非物品),ID前缀,共用类别图标,,—,
+uq_barrage_vz,弹幕Vz,Barrage Vz,独特装备,ID前缀,独立图标,uq_barrage_vz,4格 ###/.#.,精确(存档)
+uq_buddy_apron,厨房皮围裙,Leather Kitchen Apron,独特装备,ID前缀,独立图标,uq_buddy_apron,4格 ##/##,精确(存档)
+uq_buddy_mitt,铁隔热手套,Iron Oven Mitt,独特装备,ID前缀,独立图标,uq_buddy_mitt,2格 ##,精确(存档)
+uq_chef_pan,主厨的平底锅,Chef's Frying Pan,独特装备,ID前缀,独立图标,uq_chef_pan,5格 ##/##/#.,精确(存档)
+uq_gordon_eod,排爆服,Bomb Disposal Suit,独特装备,ID前缀,独立图标,uq_gordon_eod,5格 ##/##/#.,精确(存档)
+uq_gordon_horn,火药角,Powder Horn,独特装备,ID前缀,独立图标,uq_gordon_horn,2格 ##,精确(存档)
+uq_grenade_launcher,榴弹发射器,Grenade Launcher,独特装备,ID前缀,独立图标,uq_grenade_launcher,5格 ###/.##,精确(存档)
+uq_jay_jacket,铆钉机车夹克,Studded Biker Jacket,独特装备,ID前缀,独立图标,uq_jay_jacket,4格 ##/##,精确(存档)
+uq_jay_mouthguard,护齿,Mouthguard,独特装备,ID前缀,独立图标,uq_jay_mouthguard,2格 ##,精确(存档)
+uq_lucia_clip,弹匣并联夹,Magazine Coupler,独特装备,ID前缀,独立图标,uq_lucia_clip,2格 ##,精确(存档)
+uq_lucia_runner,轻量跑者背心,Light Runner Vest,独特装备,ID前缀,独立图标,uq_lucia_runner,2格 #/#,精确(存档)
+uq_luxury_jacket,高级夹克,Luxury Jacket,独特装备,ID前缀,独立图标,uq_luxury_jacket,4格 ##/##,精确(存档)
+uq_marcus_coat,防火外套,Turnout Coat,独特装备,ID前缀,独立图标,uq_marcus_coat,4格 ##/##,精确(存档)
+uq_marcus_holder,斧头挂套,Axe Holster,独特装备,ID前缀,独立图标,uq_marcus_holder,2格 #/#,精确(存档)
+uq_master_key,万能钥匙,Master Key,独特装备,ID前缀,独立图标,uq_master_key,4格 ###/.#.,精确(存档)
+uq_miyu_ampoule,强心剂安瓿,Stimulant Ampoule,独特装备,ID前缀,独立图标,uq_miyu_ampoule,2格 ##,精确(存档)
+uq_miyu_vest,救护背心,Medic Vest,独特装备,ID前缀,独立图标,uq_miyu_vest,3格 ##/#.,精确(存档)
+uq_nadia_ghillie,吉利服,Ghillie Suit,独特装备,ID前缀,独立图标,uq_nadia_ghillie,4格 ##/##,精确(存档)
+uq_nadia_rangefinder,激光测距仪,Laser Rangefinder,独特装备,ID前缀,独立图标,uq_nadia_rangefinder,2格 #/#,精确(存档)
+uq_rina_holster,枪手枪套,Gunslinger's Holster,独特装备,ID前缀,独立图标,uq_rina_holster,3格 ###,精确(存档)
+uq_rina_watch,快拔怀表,Quick-Draw Pocket Watch,独特装备,ID前缀,独立图标,uq_rina_watch,2格 ##,精确(存档)
+uq_samuel_bombvest,防爆背心,Blast Vest,独特装备,ID前缀,独立图标,uq_samuel_bombvest,4格 ##/##,精确(存档)
+uq_samuel_cap,雷管盒,Blasting Cap Case,独特装备,ID前缀,独立图标,uq_samuel_cap,2格 ##,精确(存档)
+uq_scoped_carbine,双目瞄准镜卡宾枪,Twin-Scope Carbine,独特装备,ID前缀,独立图标,uq_scoped_carbine,5格 #./##/#./#.,精确(存档)
+uq_spike_bat,钉刺球棒,Spiked Bat,独特装备,ID前缀,独立图标,uq_spike_bat,3格 #/#/#,精确(存档)
+uq_tactical_ray,战术射线枪,Tactical Ray,独特装备,ID前缀,独立图标,uq_tactical_ray,6格 ####/.##.,精确(存档)
+uq_twin_fang,双牙,Twin Fang,独特装备,ID前缀,独立图标,uq_twin_fang,6格 ###/###,精确(存档)
+uq_victor_cigar,雪茄盒,Cigar Case,独特装备,ID前缀,独立图标,uq_victor_cigar,2格 ##,精确(存档)
+uq_victor_suit,防弹西装,Bulletproof Suit,独特装备,ID前缀,独立图标,uq_victor_suit,4格 ##/##,精确(存档)
+uq_wild_hunt,荒野猎手,Wild Hunt,独特装备,ID前缀,独立图标,uq_wild_hunt,5格 ###/##.,精确(存档)
+w_antimateriel_pistol,反器材手枪,Anti-Materiel Pistol,武器·手枪,存档Class,类别图标族:handgun,icon_handgun_7,4格 ###/#..,精确(存档)
+w_antimateriel_rifle,反器材步枪,Anti-Materiel Rifle,武器·步枪,按名称推断,类别图标族:rifle,icon_rifle_4,7格 ####/.###,
+w_assault,突击步枪,Assault Rifle,武器·步枪,存档Class,类别图标族:rifle,icon_rifle_5,5格 ####/.#..,精确(存档)
+w_auto_pistol,自动手枪,Auto Pistol,武器·手枪,按名称推断,类别图标族:handgun,icon_handgun_5,2格 ##,精确(存档)
+w_auto_shotgun,自动霰弹枪,Auto Shotgun,武器·霰弹枪,按名称推断,类别图标族:shotgun,icon_shotgun_4,6格 ####/##..,
+w_axe,斧头,Axe,武器·近战,按名称推断,类别图标族:melee,icon_melee_4,4格 ###/.#.,精确(存档)
+w_chainsaw,电锯,Chainsaw,武器·近战,存档Class,类别图标族:melee,icon_melee_5,4格 ####,精确(存档)
+w_club,棍棒,Club,武器·近战,按名称推断,类别图标族:melee,icon_melee_1,3格 ###,精确(存档)
+w_crossbow,弩,Crossbow,武器·步枪,按名称推断,类别图标族:rifle,"icon_rifle_1,icon_rifle_2,icon_rifle_3,icon_rifle_4,icon_rifle_5,icon_rifle_6,icon_rifle_7,icon_rifle_8",5格 #.#/###,精确(存档)
+w_crowbar,撬棍,Crowbar,武器·近战,按名称推断,类别图标族:melee,icon_melee_2,3格 ##/#.,精确(存档)
+w_em_hammer,电磁锤,EM Hammer,武器·近战,存档Class,类别图标族:melee,icon_melee_6,4格 ##/##,精确(存档)
+w_em_mg,电磁机枪,EM Machine Gun,武器·冲锋枪,存档Class,类别图标族:smg,icon_smg_8,4格 ###/..#,精确(存档)
+w_enhanced_pistol,强化手枪,Enhanced Pistol,武器·手枪,按名称推断,类别图标族:handgun,icon_handgun_6,3格 ##/#.,精确(存档)
+w_fast_smg,高速冲锋枪,Rapid SMG,武器·冲锋枪,按名称推断,类别图标族:smg,icon_smg_4,3格 ##/#.,
+w_flamethrower,火焰喷射器,Flamethrower,武器·霰弹枪,存档Class,类别图标族:shotgun,icon_shotgun_7,5格 ###/##.,精确(存档)
+w_gatling,加特林机枪,Gatling Gun,武器·冲锋枪,存档Class,类别图标族:smg,icon_smg_7,4格 ##/##,精确(存档)
+w_heat_ray,热线炮,Heat Ray Cannon,武器·霰弹枪,存档Class,类别图标族:shotgun,icon_shotgun_8,6格 ####/##..,精确(存档)
+w_heat_sword,热能剑,Heat Sword,武器·近战,按名称推断,类别图标族:melee,icon_melee_7,3格 ###,精确(存档)
+w_heavy_pistol,大型手枪,Heavy Pistol,武器·手枪,存档Class,类别图标族:handgun,icon_handgun_3,3格 ##/#.,精确(存档)
+w_heavy_shotgun,重型霰弹枪,Heavy Shotgun,武器·霰弹枪,按名称推断,类别图标族:shotgun,icon_shotgun_5,6格 ###/###,
+w_homemade_crossbow,自制弩,Homemade Crossbow,未使用,按名称推断,,,,
+w_homemade_smg,自制冲锋枪,Homemade SMG,未使用,按名称推断,,,,
+w_laser,激光枪,Laser,武器·步枪,存档Class,类别图标族:rifle,icon_rifle_7,6格 ####/.##.,精确(存档)
+w_lmg,轻机枪,Light Machine Gun,武器·冲锋枪,存档Class,类别图标族:smg,icon_smg_5,4格 ###/#..,精确(存档)
+w_machete,砍刀,Machete,武器·近战,按名称推断,类别图标族:melee,icon_melee_3,2格 ##,精确(存档)
+w_machine_pistol,冲锋手枪,Machine Pistol,武器·冲锋枪,按名称推断,类别图标族:smg,icon_smg_1,2格 ##,精确(存档)
+w_magnum,马格南,Magnum,武器·手枪,按名称推断,类别图标族:handgun,icon_handgun_4,3格 ##/#.,精确(存档)
+w_mg,机枪,Machine Gun,武器·冲锋枪,存档Class,类别图标族:smg,icon_smg_6,4格 ###/.#.,精确(存档)
+w_pdw,PDW,PDW,武器·冲锋枪,存档Class,类别图标族:smg,icon_smg_3,3格 ###,精确(存档)
+w_pierce_cannon,穿透炮,Pierce Cannon,武器·步枪,存档Class,类别图标族:rifle,icon_rifle_6,6格 ####/##..,精确(存档)
+w_pistol,手枪,Handgun,武器·手枪,按名称推断,类别图标族:handgun,icon_handgun_1,2格 ##,
+w_pump_shotgun,泵动霰弹枪,Pump Shotgun,武器·霰弹枪,按名称推断,类别图标族:shotgun,icon_shotgun_3,5格 ####/.#..,精确(存档)
+w_rail_pistol,轨道手枪,Rail Pistol,武器·手枪,存档Class,类别图标族:handgun,icon_handgun_8,2格 ##,精确(存档)
+w_railgun,轨道炮,Railgun,武器·步枪,存档Class,类别图标族:rifle,icon_rifle_8,5格 #.#/###,精确(存档)
+w_revolver,左轮手枪,Revolver,武器·手枪,存档Class,类别图标族:handgun,icon_handgun_2,3格 ##/#.,精确(存档)
+w_rifle,步枪,Rifle,武器·步枪,按名称推断,类别图标族:rifle,icon_rifle_2,6格 ####/##..,精确(存档)
+w_rusty_pistol,生锈的手枪,Rusty Pistol,未使用,,类别图标族:handgun,无,—,
+w_sawed_off,短管霰弹枪,Sawed-Off Shotgun,武器·霰弹枪,按名称推断,类别图标族:shotgun,icon_shotgun_1,4格 ###/#,
+w_shotgun,霰弹枪,Shotgun,武器·霰弹枪,按名称推断,类别图标族:shotgun,icon_shotgun_2,5格 ####/#...,精确(存档)
+w_single_shot,单发霰弹枪,Single-Shot Shotgun,未使用,,类别图标族:shotgun,无,—,
+w_slug_cannon,独头弹炮,Slug Cannon,武器·霰弹枪,存档Class,类别图标族:shotgun,icon_shotgun_6,6格 ####/.##.,精确(存档)
+w_smg,冲锋枪,SMG,武器·冲锋枪,按名称推断,类别图标族:smg,icon_smg_2,3格 ##/#.,精确(存档)
+w_sniper,狙击步枪,Sniper Rifle,武器·步枪,按名称推断,类别图标族:rifle,icon_rifle_3,6格 ####/..##,精确(存档)
+w_vibro_blade,振动刃,Vibro Blade,武器·近战,存档Class,类别图标族:melee,icon_melee_8,2格 ##,精确(存档)
+w_wood_stick,木棍,Wooden Stick,未使用,,类别图标族:melee,无,—,
+whetstone,磨刀石,Whetstone,系统资源(非物品),ID前缀,共用类别图标,,—,

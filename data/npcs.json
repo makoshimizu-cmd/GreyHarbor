@@ -1,0 +1,397 @@
+{
+  "rina": {
+    "name": "莉娜",
+    "job": "快枪手",
+    "face": "face_0",
+    "bio": "27 岁 / 枪店老板的女儿。岛上的枪她几乎都摸过，知道哪一把在潮湿的仓库里还能打响。",
+    "quote": "枪不会骗人，会骗人的是拿枪的人。",
+    "shop": [
+      "w_m1911",
+      "w_revolver",
+      "w_machine_pistol",
+      "w_magnum",
+      "w_crossbow",
+      "ac_ap_round",
+      "ac_match_barrel",
+      "ac_boot_spikes",
+      "am_ammo_small",
+      "w_rifle",
+      "ac_short_barrel"
+    ],
+    "quests": [
+      {
+        "type": "kill",
+        "target": 8,
+        "title": "街口清场",
+        "desc": "击杀 8 个感染者，让店门口的路重新通起来。",
+        "reward_scrap": 80,
+        "reward_item": "uq_rina_watch"
+      },
+      {
+        "type": "extract",
+        "target": 1,
+        "title": "带货回来",
+        "desc": "成功撤离 1 次，把能用的枪带回来。",
+        "reward_scrap": 120,
+        "reward_item": "uq_rina_holster"
+      }
+    ],
+    "unlock_rep": 0,
+    "unique_shop": [
+      "uq_rina_watch",
+      "uq_rina_holster",
+      "uq_twin_fang"
+    ]
+  },
+  "gordon": {
+    "name": "戈登",
+    "job": "破门手",
+    "face": "face_1",
+    "bio": "52 岁 / 前陆军破门突击手。退役后在森林岛经营狩猎小屋，枪械保养和改装都接。",
+    "quote": "门后面有什么不重要，重要的是谁先开门。",
+    "shop": [
+      "w_m870",
+      "w_sawed_off",
+      "w_auto_shotgun",
+      "ac_riot_shield",
+      "w_flamethrower",
+      "w_shotgun"
+    ],
+    "quests": [
+      {
+        "type": "kill",
+        "target": 12,
+        "title": "破门前的清扫",
+        "desc": "击杀 12 个感染者，给下一次破门留出退路。",
+        "reward_scrap": 110,
+        "reward_item": "uq_gordon_horn"
+      },
+      {
+        "type": "collect",
+        "target": 2,
+        "target_item": "ammo_box",
+        "title": "弹药储备",
+        "desc": "收集 2 个弹药盒，破门手不喜欢空枪。",
+        "reward_scrap": 150,
+        "reward_item": "uq_gordon_eod"
+      }
+    ],
+    "unlock_rep": 0,
+    "unique_shop": [
+      "uq_gordon_eod",
+      "uq_gordon_horn",
+      "uq_wild_hunt"
+    ]
+  },
+  "jay": {
+    "name": "杰伊",
+    "job": "重击手",
+    "face": "face_9",
+    "bio": "19 岁 / 暑期住宿打工。被戈登在偷东西时抓过，现在用一根钉刺球棒还债。",
+    "quote": "跑得快不算本事，跑回来才算。",
+    "shop": [
+      "w_machete",
+      "w_crowbar",
+      "w_club",
+      "w_chainsaw",
+      "ac_big_whetstone",
+      "ac_quick_sheath",
+      "ac_knuckle_wrap"
+    ],
+    "quests": [
+      {
+        "type": "kill",
+        "target": 10,
+        "title": "试手感",
+        "desc": "用近战或枪械击杀 10 个感染者。",
+        "reward_scrap": 90,
+        "reward_item": "uq_jay_mouthguard"
+      },
+      {
+        "type": "extract",
+        "target": 2,
+        "title": "两趟脚程",
+        "desc": "成功撤离 2 次，证明你不是只会闯祸。",
+        "reward_scrap": 140,
+        "reward_item": "uq_jay_jacket"
+      }
+    ],
+    "unlock_rep": 8,
+    "unique_shop": [
+      "uq_jay_jacket",
+      "uq_jay_mouthguard",
+      "uq_spike_bat"
+    ]
+  },
+  "lucia": {
+    "name": "露西亚",
+    "job": "侦察兵",
+    "face": "face_6",
+    "bio": "26 岁 / 自然公园护林员。群岛的每条兽径都刻在她脑子里。",
+    "quote": "先看见的人，才有资格决定要不要开枪。",
+    "shop": [
+      "w_smg",
+      "w_pdw",
+      "w_ak",
+      "ac_shot_counter"
+    ],
+    "quests": [
+      {
+        "type": "investigate",
+        "target": 3,
+        "title": "标记路线",
+        "desc": "在战局中调查 3 处新区域，补全路线图。",
+        "reward_scrap": 100,
+        "reward_item": "uq_lucia_clip"
+      },
+      {
+        "type": "extract",
+        "target": 1,
+        "title": "带路回来",
+        "desc": "成功撤离 1 次，把新路线带回来。",
+        "reward_scrap": 130,
+        "reward_item": "uq_lucia_runner"
+      }
+    ],
+    "unlock_rep": 2,
+    "unique_shop": [
+      "uq_lucia_runner",
+      "uq_lucia_clip",
+      "uq_scoped_carbine"
+    ]
+  },
+  "marcus": {
+    "name": "马库斯",
+    "job": "消防员",
+    "face": "face_5",
+    "bio": "34 岁 / 岛上的消防员。研究楼火灾后，他成了少数从火场里活着走出来的人。",
+    "quote": "火会熄，烟会散，人得继续走。",
+    "shop": [
+      "ar_vest",
+      "ar_plate_armor",
+      "ar_helmet",
+      "ar_gloves",
+      "ar_supporter"
+    ],
+    "quests": [
+      {
+        "type": "kill",
+        "target": 15,
+        "title": "清出通道",
+        "desc": "击杀 15 个感染者，给幸存者清出一条通道。",
+        "reward_scrap": 120,
+        "reward_item": "uq_marcus_holder"
+      },
+      {
+        "type": "extract",
+        "target": 1,
+        "title": "再进火场",
+        "desc": "成功撤离 1 次，带回能用的防护装备。",
+        "reward_scrap": 160,
+        "reward_item": "uq_marcus_coat"
+      }
+    ],
+    "unlock_rep": 4,
+    "unique_shop": [
+      "uq_marcus_coat",
+      "uq_marcus_holder",
+      "uq_master_key"
+    ]
+  },
+  "miyu": {
+    "name": "美优",
+    "job": "医护兵",
+    "face": "face_2",
+    "bio": "24 岁 / 诊所护士。她的急救包总是比别人的重，因为她从不赌运气。",
+    "quote": "先止血，再说话。",
+    "shop": [
+      "medkit",
+      "md_bandage",
+      "stim",
+      "auto_injector",
+      "stimulant"
+    ],
+    "quests": [
+      {
+        "type": "collect",
+        "target": 2,
+        "target_item": "medkit",
+        "title": "补给药箱",
+        "desc": "收集 2 个急救包，诊所的库存快见底了。",
+        "reward_scrap": 90,
+        "reward_item": "uq_miyu_ampoule"
+      },
+      {
+        "type": "extract",
+        "target": 1,
+        "title": "平安回来",
+        "desc": "成功撤离 1 次，别让诊所再少一个人。",
+        "reward_scrap": 130,
+        "reward_item": "uq_miyu_vest"
+      }
+    ],
+    "unlock_rep": 0,
+    "unique_shop": [
+      "uq_miyu_vest",
+      "uq_miyu_ampoule",
+      "uq_barrage_vz"
+    ]
+  },
+  "nadia": {
+    "name": "娜迪亚",
+    "job": "神射手",
+    "face": "face_7",
+    "bio": "31 岁 / 前涅瑞伊斯财团狙击手。研究楼出事那晚，她在瞭望塔上看见了一切。",
+    "quote": "犹豫一秒钟，代价可能是一整队人。",
+    "shop": [
+      "w_svd",
+      "w_antimateriel_rifle",
+      "w_lmg",
+      "ac_incendiary_mag",
+      "ac_shooting_goggles",
+      "ac_long_barrel"
+    ],
+    "quests": [
+      {
+        "type": "kill",
+        "target": 10,
+        "title": "远距离清点",
+        "desc": "击杀 10 个感染者，保持射程优势。",
+        "reward_scrap": 120,
+        "reward_item": "uq_nadia_rangefinder"
+      },
+      {
+        "type": "investigate",
+        "target": 4,
+        "title": "研究楼外围",
+        "desc": "调查 4 处新区域，找到回研究楼的路。",
+        "reward_scrap": 180,
+        "reward_item": "uq_nadia_ghillie"
+      }
+    ],
+    "unlock_rep": 6,
+    "unique_shop": [
+      "uq_nadia_ghillie",
+      "uq_nadia_rangefinder",
+      "uq_tactical_ray"
+    ]
+  },
+  "samuel": {
+    "name": "塞缪尔",
+    "job": "科学家",
+    "face": "face_8",
+    "bio": "61 岁 / 前涅瑞伊斯财团化学家。他知道研究楼里发生了什么，也知道怎么再进去。",
+    "quote": "证据不会自己走回来，得有人去拿。",
+    "shop": [
+      "ar_helmet",
+      "ac_hotload_mag",
+      "armor_pad",
+      "ac_ballistic_panel",
+      "ex_pipe_bomb"
+    ],
+    "quests": [
+      {
+        "type": "collect",
+        "target": 2,
+        "target_item": "ammo_box",
+        "title": "现场取样",
+        "desc": "收集 2 个弹药盒，用于改装雷管和破片测试。",
+        "reward_scrap": 130,
+        "reward_item": "uq_samuel_cap"
+      },
+      {
+        "type": "investigate",
+        "target": 3,
+        "title": "重返研究楼",
+        "desc": "调查 3 处新区域，确认研究楼入口仍然安全。",
+        "reward_scrap": 190,
+        "reward_item": "uq_samuel_bombvest"
+      }
+    ],
+    "unlock_rep": 10,
+    "unique_shop": [
+      "uq_samuel_bombvest",
+      "uq_samuel_cap"
+    ]
+  },
+  "buddy": {
+    "name": "巴迪",
+    "job": "战斗厨师",
+    "face": "face_3",
+    "bio": "45 岁 / 酒店主厨。他不允许任何人直接吃罐头，也不允许感染者靠近他的厨房。",
+    "quote": "最后一餐也要好好做，最后一战也一样。",
+    "shop": [
+      "medkit",
+      "stim",
+      "ar_bandana",
+      "md_bandage",
+      "ac_big_whetstone",
+      "ac_iron_apron"
+    ],
+    "quests": [
+      {
+        "type": "collect",
+        "target": 2,
+        "target_item": "stim",
+        "title": "厨房补给",
+        "desc": "收集 2 支兴奋剂，厨房需要一点提神的东西。",
+        "reward_scrap": 100,
+        "reward_item": "uq_buddy_mitt"
+      },
+      {
+        "type": "kill",
+        "target": 8,
+        "title": "赶走食客",
+        "desc": "击杀 8 个感染者，别让它们再碰厨房的门。",
+        "reward_scrap": 150,
+        "reward_item": "uq_buddy_apron"
+      }
+    ],
+    "unlock_rep": 12,
+    "unique_shop": [
+      "uq_buddy_apron",
+      "uq_buddy_mitt",
+      "uq_chef_pan"
+    ]
+  },
+  "victor": {
+    "name": "维克多",
+    "job": "电影明星",
+    "face": "face_4",
+    "bio": "38 岁 / 动作片明星。镜头前他什么都不怕，镜头外只有露西亚知道他有多胆小。",
+    "quote": "动作片最重要的是活着拍完最后一条。",
+    "shop": [
+      "w_gatling",
+      "w_rail_pistol",
+      "ac_shooting_gloves",
+      "w_pierce_cannon",
+      "ac_light_chest_rig",
+      "ac_tactical_goggles",
+      "ac_chain_belt"
+    ],
+    "quests": [
+      {
+        "type": "extract",
+        "target": 2,
+        "title": "补拍镜头",
+        "desc": "成功撤离 2 次，把能用的素材带回来。",
+        "reward_scrap": 140,
+        "reward_item": "uq_victor_cigar"
+      },
+      {
+        "type": "kill",
+        "target": 12,
+        "title": "动作场面",
+        "desc": "击杀 12 个感染者，这场戏不需要替身。",
+        "reward_scrap": 200,
+        "reward_item": "uq_victor_suit"
+      }
+    ],
+    "unlock_rep": 14,
+    "unique_shop": [
+      "uq_victor_suit",
+      "uq_victor_cigar",
+      "uq_luxury_jacket"
+    ]
+  }
+}

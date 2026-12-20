@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bbc5ymr6wdkao"
+
+[deps]
+
+files=["res://data/item_mapping_v8.chinese.translation", "res://data/item_mapping_v8.english.translation", "res://data/item_mapping_v8.category.translation", "res://data/item_mapping_v8.category.translation", "res://data/item_mapping_v8.icon.translation", "res://data/item_mapping_v8.icon.translation", "res://data/item_mapping_v8.grid.translation", "res://data/item_mapping_v8.shape.translation"]
+
+source_file="res://data/item_mapping_v8.csv"
+dest_files=["res://data/item_mapping_v8.chinese.translation", "res://data/item_mapping_v8.english.translation", "res://data/item_mapping_v8.category.translation", "res://data/item_mapping_v8.category.translation", "res://data/item_mapping_v8.icon.translation", "res://data/item_mapping_v8.icon.translation", "res://data/item_mapping_v8.grid.translation", "res://data/item_mapping_v8.shape.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

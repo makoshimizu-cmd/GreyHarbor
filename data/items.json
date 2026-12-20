@@ -1,0 +1,4338 @@
+{
+  "w_m1911": {
+    "name": "手枪",
+    "en": "PM",
+    "type": "weapon",
+    "icon": "icon_handgun_1",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 150,
+    "rarity": "common",
+    "keep": true,
+    "desc": "紧凑的苏制手枪。弹匣小，但握在手里很稳。",
+    "weapon": {
+      "dmg": 20,
+      "rpm": 320,
+      "mag": 8,
+      "reload": 1.35,
+      "spread": 1.7,
+      "pellets": 1,
+      "noise": 720,
+      "range": 850,
+      "crit": 0.15,
+      "recoil": 1.1,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.34,
+      "gun_w": 46,
+      "mags": -1,
+      "crosshair_size": 0.78,
+      "crosshair_bloom": 1.15,
+      "class": "pistol"
+    },
+    "mask": [
+      "##"
+    ],
+    "face_left": false,
+    "class": "pistol",
+    "gun_w": 46.0,
+    "weight": 1.2
+  },
+  "w_smg": {
+    "name": "冲锋枪",
+    "en": "Uzi",
+    "type": "weapon",
+    "icon": "icon_smg_2",
+    "shape": [
+      2,
+      2
+    ],
+    "value": 320,
+    "rarity": "common",
+    "keep": true,
+    "desc": "短小、射速极快，室内清剿时子弹像泼出去一样。",
+    "weapon": {
+      "dmg": 11,
+      "rpm": 780,
+      "mag": 30,
+      "reload": 1.9,
+      "spread": 4.4,
+      "pellets": 1,
+      "noise": 880,
+      "range": 1080,
+      "crit": 0.1,
+      "recoil": 0.8,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.4,
+      "gun_w": 64,
+      "mags": 4,
+      "crosshair_size": 0.62,
+      "crosshair_bloom": 1.0,
+      "class": "smg"
+    },
+    "mask": [
+      "##",
+      "#."
+    ],
+    "face_left": false,
+    "class": "smg",
+    "gun_w": 58.0,
+    "weight": 2.4
+  },
+  "w_m870": {
+    "name": "泵动霰弹枪",
+    "en": "Pump Shotgun",
+    "type": "weapon",
+    "icon": "icon_shotgun_3",
+    "shape": [
+      4,
+      2
+    ],
+    "value": 420,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "一次一发，近距离终结问题。八颗弹丸能把壮汉推个趔趄。",
+    "weapon": {
+      "dmg": 8,
+      "rpm": 72,
+      "mag": 6,
+      "reload": 2.7,
+      "spread": 9.0,
+      "pellets": 8,
+      "noise": 1150,
+      "range": 560,
+      "crit": 0.08,
+      "recoil": 3.2,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.44,
+      "knock": 110,
+      "gun_w": 76,
+      "mags": 4,
+      "crosshair_size": 1.25,
+      "crosshair_bloom": 1.35,
+      "class": "shotgun"
+    },
+    "mask": [
+      "####",
+      ".#.."
+    ],
+    "face_left": false,
+    "class": "shotgun",
+    "gun_w": 72.0,
+    "weight": 9.0
+  },
+  "w_ak": {
+    "name": "突击步枪",
+    "en": "AKM",
+    "type": "weapon",
+    "icon": "icon_rifle_5",
+    "shape": [
+      4,
+      2
+    ],
+    "value": 620,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "木托突击步枪。后坐力大，但每一发都够分量。",
+    "weapon": {
+      "dmg": 24,
+      "rpm": 540,
+      "mag": 30,
+      "reload": 2.15,
+      "spread": 2.8,
+      "pellets": 1,
+      "noise": 1180,
+      "range": 1300,
+      "crit": 0.12,
+      "recoil": 1.7,
+      "auto": true,
+      "sound": "gun_rifle",
+      "gun_scale": 0.5,
+      "gun_w": 86,
+      "mags": 4,
+      "crosshair_size": 1.0,
+      "crosshair_bloom": 1.55,
+      "class": "rifle"
+    },
+    "mask": [
+      "####",
+      ".#.."
+    ],
+    "face_left": false,
+    "class": "rifle",
+    "gun_w": 82.0,
+    "weight": 7.2
+  },
+  "w_svd": {
+    "name": "狙击步枪",
+    "en": "Bolt-Action Rifle",
+    "type": "weapon",
+    "icon": "icon_rifle_3",
+    "shape": [
+      4,
+      2
+    ],
+    "value": 850,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "栓动狙击步枪。一发穿两具，枪声会招来半张地图的丧尸。",
+    "weapon": {
+      "dmg": 65,
+      "rpm": 55,
+      "mag": 5,
+      "reload": 2.5,
+      "spread": 0.5,
+      "pellets": 1,
+      "noise": 1400,
+      "range": 1700,
+      "crit": 0.3,
+      "recoil": 3.6,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.54,
+      "pierce": 2,
+      "gun_w": 100,
+      "mags": 3,
+      "crosshair_size": 0.42,
+      "crosshair_bloom": 1.9,
+      "class": "sniper"
+    },
+    "mask": [
+      "####",
+      "..##"
+    ],
+    "face_left": true,
+    "class": "sniper",
+    "gun_w": 92.0,
+    "weight": 14.4
+  },
+  "ar_vest": {
+    "name": "防弹插板背心",
+    "en": "Plate Carrier",
+    "type": "armor",
+    "icon": "ar_vest",
+    "shape": [
+      2,
+      2
+    ],
+    "value": 200,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "磨损的插板背心。每次行动开始时补满护甲。",
+    "armor": 55,
+    "mask": [
+      "##",
+      "##"
+    ],
+    "speed_mul": 0.93,
+    "weight": 7.5
+  },
+  "ar_plate_armor": {
+    "name": "防暴护甲",
+    "en": "Riot Armor",
+    "type": "armor",
+    "icon": "ar_plate_armor",
+    "shape": [
+      3,
+      2
+    ],
+    "value": 380,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "厚重的防暴套装，跑起来会响，但能扛住好几口。",
+    "armor": 100,
+    "mask": [
+      "###",
+      "##."
+    ],
+    "speed_mul": 0.84,
+    "weight": 15.0
+  },
+  "medkit": {
+    "name": "急救包",
+    "en": "First Aid Kit",
+    "type": "med",
+    "icon": "ac_first_aid_kit",
+    "shape": [
+      2,
+      2
+    ],
+    "value": 45,
+    "rarity": "common",
+    "keep": true,
+    "desc": "战场上的硬通货。",
+    "use": {
+      "heal": 75,
+      "heal_time": 3.0
+    },
+    "use_text": "3 秒内恢复 75 HP；受击或攻击会打断",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "weight": 1.0
+  },
+  "stim": {
+    "name": "医用兴奋剂",
+    "en": "Medical Stim",
+    "type": "stim",
+    "icon": "ac_medical_stim",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 40,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "逃命，或者冲进撤离点。",
+    "use": {
+      "speed": 1.35,
+      "duration": 8
+    },
+    "use_text": "8 秒内移速 +35%",
+    "mask": [
+      "##"
+    ],
+    "weight": 0.1
+  },
+  "ammo_box": {
+    "name": "弹药箱",
+    "en": "Ammo Box",
+    "type": "buff",
+    "icon": "am_ammo_box",
+    "shape": [
+      3,
+      1
+    ],
+    "value": 60,
+    "rarity": "common",
+    "keep": false,
+    "desc": "补品做得挺扎实，换弹时不用再翻来翻去。",
+    "effect": {
+      "reload": -0.15,
+      "mag": 0.15
+    },
+    "effect_text": "换弹 +15% / 弹匣 +15%",
+    "mask": [
+      "###"
+    ]
+  },
+  "dot_sight": {
+    "name": "红点瞄准镜",
+    "en": "Red Dot Sight",
+    "type": "buff",
+    "icon": "ac_dot_sight",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 55,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "红点有些旧，压住近距离的慌乱仍然够用。",
+    "effect": {
+      "vision": 0.1,
+      "ads_spread": -0.08
+    },
+    "effect_text": "视野 +10% / ADS 散布额外 -8%",
+    "mask": [
+      "##"
+    ]
+  },
+  "high_scope": {
+    "name": "高倍瞄准镜",
+    "en": "High-Mag Scope",
+    "type": "buff",
+    "icon": "ac_high_scope",
+    "shape": [
+      2,
+      2
+    ],
+    "value": 90,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "镜片带着划痕，但远处的轮廓还是看得清。",
+    "effect": {
+      "vision": 0.2,
+      "ads_spread": -0.2
+    },
+    "effect_text": "视野 +20% / ADS 散布额外 -20%",
+    "mask": [
+      "##",
+      "#."
+    ]
+  },
+  "grip": {
+    "name": "配重握把",
+    "en": "Weighted Grip",
+    "type": "buff",
+    "icon": "ac_weight_grip",
+    "shape": [
+      1,
+      2
+    ],
+    "value": 55,
+    "rarity": "common",
+    "keep": false,
+    "desc": "老握把磨出了手型，扣起来不飘。",
+    "effect": {
+      "dmg_melee": 0.15
+    },
+    "effect_text": "近战伤害 +15%",
+    "mask": [
+      "#",
+      "#"
+    ]
+  },
+  "gun_toolkit": {
+    "name": "枪械工具包",
+    "en": "Gun Toolkit",
+    "type": "buff",
+    "icon": "ac_gun_toolkit",
+    "shape": [
+      1,
+      3
+    ],
+    "value": 90,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "拧过太多螺丝的小工具箱，火器愿意听它的。",
+    "effect": {
+      "dmg": 0.15
+    },
+    "effect_text": "枪械伤害 +15%",
+    "mask": [
+      "#",
+      "#",
+      "#"
+    ]
+  },
+  "armor_pad": {
+    "name": "防弹垫",
+    "en": "Ballistic Pad",
+    "type": "consumable",
+    "icon": "ac_ballistic_pad",
+    "shape": [
+      1,
+      1
+    ],
+    "value": 45,
+    "rarity": "common",
+    "keep": false,
+    "desc": "塞进背心里的垫板，硬得不体面。",
+    "mask": [
+      "#"
+    ],
+    "use": {
+      "armor": 15
+    },
+    "use_text": "使用后护甲补充 15 点",
+    "weight": 0.4
+  },
+  "mag_case": {
+    "name": "备用弹匣盒",
+    "en": "Spare Mag Case",
+    "type": "buff",
+    "icon": "ac_mag_case",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 40,
+    "rarity": "common",
+    "keep": false,
+    "desc": "备用弹匣贴在一起，换手时省下一截。",
+    "effect": {
+      "mags": 1
+    },
+    "effect_text": "备用弹匣 +1",
+    "mask": [
+      "##"
+    ]
+  },
+  "laser_sight": {
+    "name": "激光瞄准器",
+    "en": "Laser Sight",
+    "type": "buff",
+    "icon": "ac_laser_sight",
+    "shape": [
+      1,
+      2
+    ],
+    "value": 50,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "一条细红光，足够让慌乱先退半步。",
+    "effect": {
+      "spread": -0.08,
+      "crit": 0.03
+    },
+    "effect_text": "散布 -8% / 暴击率 +3%",
+    "mask": [
+      "#",
+      "#"
+    ]
+  },
+  "gold_watch": {
+    "name": "高级手表",
+    "en": "Luxury Watch",
+    "type": "junk",
+    "icon": "ac_luxury_watch",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 1000,
+    "rarity": "epic",
+    "keep": false,
+    "desc": "表盘裂了，机芯还在走。营地的商人会喜欢。",
+    "effect_text": "",
+    "mask": [
+      "##"
+    ],
+    "weight": 0.3
+  },
+  "stopwatch": {
+    "name": "战术计时器",
+    "en": "Tactical Timer",
+    "type": "junk",
+    "icon": "ac_tactical_timer",
+    "shape": [
+      3,
+      1
+    ],
+    "value": 250,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "还残留着上一支小队的计时。",
+    "effect_text": "",
+    "mask": [
+      "###"
+    ]
+  },
+  "w_revolver": {
+    "name": "左轮手枪",
+    "en": "Revolver",
+    "type": "weapon",
+    "icon": "icon_handgun_2",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "#."
+    ],
+    "value": 280,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "六发转轮，停下一只冲脸的壮汉通常只需要两三发。",
+    "weapon": {
+      "dmg": 38,
+      "rpm": 110,
+      "mag": 6,
+      "reload": 2.4,
+      "spread": 2.0,
+      "pellets": 1,
+      "noise": 1000,
+      "range": 900,
+      "crit": 0.22,
+      "recoil": 2.6,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.5,
+      "gun_w": 42.0,
+      "pierce": 1,
+      "knock": 0,
+      "mags": 3,
+      "crosshair_size": 0.8,
+      "crosshair_bloom": 1.2,
+      "class": "pistol"
+    },
+    "face_left": false,
+    "icon_grid_fit": "mask_l",
+    "class": "pistol",
+    "gun_w": 42.0,
+    "gun_rot": 0.7853981633974483,
+    "weight": 1.98
+  },
+  "w_pdw": {
+    "name": "PDW",
+    "en": "PDW",
+    "type": "weapon",
+    "icon": "icon_smg_3",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "value": 500,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "介于冲锋枪和步枪之间的短管武器，室内中距离都能打。",
+    "weapon": {
+      "dmg": 15,
+      "rpm": 900,
+      "mag": 40,
+      "reload": 1.9,
+      "spread": 3.4,
+      "pellets": 1,
+      "noise": 860,
+      "range": 1120,
+      "crit": 0.1,
+      "recoil": 0.9,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.5,
+      "gun_w": 72,
+      "pierce": 1,
+      "knock": 0,
+      "mags": 4,
+      "crosshair_size": 0.63,
+      "crosshair_bloom": 1.05,
+      "class": "smg"
+    },
+    "face_left": true,
+    "class": "smg",
+    "gun_w": 58.0,
+    "weight": 2.88
+  },
+  "w_lmg": {
+    "name": "轻机枪",
+    "en": "Light Machine Gun",
+    "type": "weapon",
+    "icon": "icon_smg_5",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      "#.."
+    ],
+    "value": 900,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "弹链供弹的压制武器。后坐力大，但六十发足够把走廊清空。",
+    "weapon": {
+      "dmg": 16,
+      "rpm": 800,
+      "mag": 60,
+      "reload": 3.4,
+      "spread": 3.8,
+      "pellets": 1,
+      "noise": 1250,
+      "range": 1000,
+      "crit": 0.1,
+      "recoil": 1.9,
+      "auto": true,
+      "sound": "gun_rifle",
+      "gun_scale": 0.5,
+      "gun_w": 96,
+      "pierce": 1,
+      "knock": 0,
+      "mags": 2,
+      "crosshair_size": 1.05,
+      "crosshair_bloom": 1.5,
+      "class": "smg"
+    },
+    "face_left": false,
+    "class": "rifle",
+    "gun_w": 86.0,
+    "weight": 3.84
+  },
+  "w_auto_shotgun": {
+    "name": "自动霰弹枪",
+    "en": "Auto Shotgun",
+    "type": "weapon",
+    "icon": "icon_shotgun_4",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "##.."
+    ],
+    "value": 820,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "扣住扳机就能连续喷霰弹，近距离的尸群会被直接推回去。",
+    "weapon": {
+      "dmg": 8,
+      "rpm": 210,
+      "mag": 8,
+      "reload": 3.0,
+      "spread": 7.0,
+      "pellets": 7,
+      "noise": 1200,
+      "range": 560,
+      "crit": 0.06,
+      "recoil": 2.2,
+      "auto": true,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.5,
+      "gun_w": 88,
+      "pierce": 1,
+      "knock": 60,
+      "mags": 3,
+      "crosshair_size": 1.22,
+      "crosshair_bloom": 1.3,
+      "class": "shotgun"
+    },
+    "face_left": false,
+    "class": "shotgun",
+    "gun_w": 72.0,
+    "weight": 11.7
+  },
+  "w_antimateriel_rifle": {
+    "name": "反器材步枪",
+    "en": "Anti-Materiel Rifle",
+    "type": "weapon",
+    "icon": "icon_rifle_4",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      ".###"
+    ],
+    "value": 1700,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "打装甲车用的东西。一发能穿过三具感染者，声音会传遍半张地图。",
+    "weapon": {
+      "dmg": 60,
+      "rpm": 128,
+      "mag": 15,
+      "reload": 3.6,
+      "spread": 0.35,
+      "pellets": 1,
+      "noise": 1600,
+      "range": 1500,
+      "crit": 0.35,
+      "recoil": 5.2,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.5,
+      "gun_w": 118,
+      "pierce": 3,
+      "knock": 0,
+      "mags": 2,
+      "crosshair_size": 0.38,
+      "crosshair_bloom": 2.05,
+      "class": "sniper"
+    },
+    "face_left": true,
+    "class": "sniper",
+    "gun_w": 96.0,
+    "weight": 19.6
+  },
+  "w_rail_pistol": {
+    "name": "轨道手枪",
+    "en": "Rail Pistol",
+    "type": "weapon",
+    "icon": "icon_handgun_8",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 1250,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "用电磁轨道加速弹丸的手枪。枪身很轻，停止作用却像一记闷锤。",
+    "weapon": {
+      "dmg": 62,
+      "rpm": 85,
+      "mag": 4,
+      "reload": 2.6,
+      "spread": 1.0,
+      "pellets": 1,
+      "noise": 900,
+      "range": 1000,
+      "crit": 0.25,
+      "recoil": 2.0,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.5,
+      "gun_w": 58,
+      "pierce": 2,
+      "knock": 0,
+      "mags": 2,
+      "crosshair_size": 0.82,
+      "crosshair_bloom": 1.3,
+      "class": "pistol"
+    },
+    "face_left": true,
+    "class": "pistol",
+    "gun_w": 50.0,
+    "weight": 1.56
+  },
+  "w_sawed_off": {
+    "name": "短管霰弹枪",
+    "en": "Sawed-Off",
+    "type": "weapon",
+    "icon": "icon_shotgun_1",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      "#.."
+    ],
+    "value": 320,
+    "rarity": "common",
+    "keep": true,
+    "desc": "锯短枪管的双管霰弹枪。两发，够近，够响。",
+    "weapon": {
+      "dmg": 7,
+      "rpm": 90,
+      "mag": 2,
+      "reload": 2.0,
+      "spread": 10.0,
+      "pellets": 7,
+      "noise": 1100,
+      "range": 420,
+      "crit": 0.08,
+      "recoil": 3.0,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.5,
+      "gun_w": 66,
+      "pierce": 1,
+      "knock": 100,
+      "mags": 3,
+      "crosshair_size": 1.3,
+      "crosshair_bloom": 1.4,
+      "class": "shotgun"
+    },
+    "face_left": false,
+    "class": "shotgun",
+    "gun_w": 64.0,
+    "weight": 6.0
+  },
+  "w_gatling": {
+    "name": "加特林机枪",
+    "en": "Gatling LMG",
+    "type": "weapon",
+    "icon": "icon_smg_7",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "##"
+    ],
+    "value": 2200,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "需要双手抱住的转管机枪。弹匣像一只小箱子，开火时像在拆房子。",
+    "weapon": {
+      "dmg": 12,
+      "rpm": 1200,
+      "mag": 120,
+      "reload": 5.0,
+      "spread": 5.5,
+      "pellets": 1,
+      "noise": 1600,
+      "range": 1250,
+      "crit": 0.08,
+      "recoil": 1.2,
+      "auto": true,
+      "sound": "gun_rifle",
+      "gun_scale": 0.5,
+      "gun_w": 104,
+      "pierce": 1,
+      "knock": 0,
+      "mags": 1,
+      "crosshair_size": 1.12,
+      "crosshair_bloom": 1.35,
+      "class": "rifle"
+    },
+    "face_left": true,
+    "class": "rifle",
+    "gun_w": 86.0,
+    "weight": 6.72
+  },
+  "w_machine_pistol": {
+    "name": "冲锋手枪",
+    "en": "Machine Pistol",
+    "type": "weapon",
+    "icon": "icon_smg_1",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 380,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "能塞进外套内袋的全自动手枪，弹匣一空就换。",
+    "weapon": {
+      "dmg": 12,
+      "rpm": 1000,
+      "mag": 25,
+      "reload": 1.7,
+      "spread": 4.0,
+      "pellets": 1,
+      "noise": 800,
+      "range": 1000,
+      "crit": 0.08,
+      "recoil": 0.7,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.5,
+      "gun_w": 44.0,
+      "pierce": 1,
+      "knock": 0,
+      "mags": 4,
+      "crosshair_size": 0.6,
+      "crosshair_bloom": 1.0,
+      "class": "pistol"
+    },
+    "face_left": true,
+    "class": "pistol",
+    "gun_w": 44.0,
+    "weight": 1.32
+  },
+  "ar_helmet": {
+    "name": "头盔",
+    "en": "Ballistic Helmet",
+    "type": "armor",
+    "icon": "ar_helmet",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 90,
+    "rarity": "common",
+    "keep": true,
+    "desc": "只护住脑袋的轻便头盔。挡不住几口，但跑得快。",
+    "armor": 30,
+    "speed_mul": 1.0,
+    "weight": 2.5,
+    "damage_reduce": 0.05,
+    "effect_text": "受到伤害 -5%"
+  },
+  "auto_injector": {
+    "name": "自动注射器",
+    "en": "Auto-Injector",
+    "type": "stim",
+    "icon": "ac_auto_injector",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 75,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "一次性自动注射器：愈合小伤口，并在几秒内让腿不那么沉。",
+    "use": {
+      "heal": 25,
+      "speed": 1.25,
+      "duration": 6
+    },
+    "use_text": "回复 25 / 6 秒移速 +25%",
+    "weight": 0.1
+  },
+  "ac_ammo_belt": {
+    "name": "弹药带",
+    "en": "Ammo Belt",
+    "type": "buff",
+    "icon": "ac_ammo_belt",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "value": 160,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "把散装弹匣串在腰带上。",
+    "effect": {
+      "mag": 0.45
+    },
+    "effect_text": "弹匣 +45%"
+  },
+  "ac_ap_pack": {
+    "name": "穿甲弹包",
+    "en": "AP Rounds Pack",
+    "type": "buff",
+    "icon": "ac_ap_pack",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 140,
+    "rarity": "epic",
+    "keep": false,
+    "desc": "压满钢芯穿甲弹的帆布包。",
+    "effect": {
+      "dmg": 0.08,
+      "pierce_chance": 0.25
+    },
+    "effect_text": "枪械伤害 +8% / 25% 概率穿透 +1"
+  },
+  "ac_armor_plate": {
+    "name": "装甲板",
+    "en": "Armor Plate",
+    "type": "buff",
+    "icon": "ac_armor_plate",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 130,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "一块能塞进背包侧袋的陶瓷插板。",
+    "effect": {
+      "armor_pct": 0.2
+    },
+    "effect_text": "护甲 +20%"
+  },
+  "ac_long_barrel": {
+    "name": "长枪管",
+    "en": "Long Barrel",
+    "type": "buff",
+    "icon": "ac_long_barrel",
+    "shape": [
+      4,
+      1
+    ],
+    "mask": [
+      "####"
+    ],
+    "value": 260,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "更长的枪管，更远的有效射程。",
+    "effect": {
+      "range": 0.45
+    },
+    "effect_text": "射程 +45%"
+  },
+  "ac_muzzle_brake": {
+    "name": "枪口制退器",
+    "en": "Muzzle Brake",
+    "type": "buff",
+    "icon": "ac_muzzle_brake",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "value": 80,
+    "rarity": "common",
+    "keep": false,
+    "desc": "把一部分枪声导向两侧消散。",
+    "effect": {
+      "noise_mul": 0.88
+    },
+    "effect_text": "噪声 -12%"
+  },
+  "ac_drum_mag": {
+    "name": "弹鼓",
+    "en": "Drum Magazine",
+    "type": "buff",
+    "icon": "ac_drum_mag",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "value": 220,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "圆鼓鼓的弹鼓，装弹量惊人。",
+    "effect": {
+      "mag": 0.6
+    },
+    "effect_text": "弹匣 +60%"
+  },
+  "ac_laser_pointer": {
+    "name": "激光笔",
+    "en": "Laser Pointer",
+    "type": "buff",
+    "icon": "ac_laser_pointer",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "value": 70,
+    "rarity": "common",
+    "keep": false,
+    "desc": "夹在导轨上的小激光，腰射时好用。",
+    "effect": {
+      "spread": -0.04,
+      "crit": 0.01
+    },
+    "effect_text": "散布 -4% / 暴击率 +1%"
+  },
+  "ac_iron_sight": {
+    "name": "机械瞄具",
+    "en": "Iron Sights",
+    "type": "buff",
+    "icon": "ac_iron_sight",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "#.",
+      "##"
+    ],
+    "value": 130,
+    "rarity": "common",
+    "keep": false,
+    "desc": "老派但可靠的机械准星。",
+    "effect": {
+      "vision": 0.15,
+      "ads_spread": -0.1
+    },
+    "effect_text": "视野 +15% / ADS 散布额外 -10%"
+  },
+  "ac_reinforced_stock": {
+    "name": "强化枪托",
+    "en": "Reinforced Stock",
+    "type": "buff",
+    "icon": "ac_reinforced_stock",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 120,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "把枪托顶进肩窝，后坐力会听话一些。",
+    "effect": {
+      "recoil": -0.28
+    },
+    "effect_text": "后坐 -28%"
+  },
+  "ac_grip_tape": {
+    "name": "防滑胶带",
+    "en": "Grip Tape",
+    "type": "buff",
+    "icon": "ac_grip_tape",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "value": 45,
+    "rarity": "common",
+    "keep": false,
+    "desc": "缠在握把上的粗糙胶带。",
+    "effect": {
+      "spread": -0.05
+    },
+    "effect_text": "散布 -5%"
+  },
+  "ac_high_power_laser": {
+    "name": "高功率激光模块",
+    "en": "High-Power Laser Module",
+    "type": "buff",
+    "icon": "ac_high_power_laser",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 180,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "可见光斑在雾里像一根针。",
+    "effect": {
+      "spread": -0.18,
+      "crit": 0.04
+    },
+    "effect_text": "散布 -18% / 暴击率 +4%"
+  },
+  "ac_quick_mag_pouch": {
+    "name": "快取弹匣袋",
+    "en": "Quick Mag Pouch",
+    "type": "buff",
+    "icon": "ac_quick_mag_pouch",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "value": 85,
+    "rarity": "common",
+    "keep": false,
+    "desc": "开口朝上的弹匣袋，换弹更快。",
+    "effect": {
+      "reload": -0.15
+    },
+    "effect_text": "换弹 +15%"
+  },
+  "ac_gun_oil": {
+    "name": "枪油",
+    "en": "Gun Oil",
+    "type": "buff",
+    "icon": "ac_gun_oil",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 60,
+    "rarity": "common",
+    "keep": false,
+    "desc": "一小瓶枪油，能让枪机顺滑不少。",
+    "effect": {
+      "reload": -0.1,
+      "rpm": 0.08
+    },
+    "effect_text": "换弹 +10% / 射速 +8%"
+  },
+  "ac_recoil_pad": {
+    "name": "后坐力垫",
+    "en": "Recoil Pad",
+    "type": "buff",
+    "icon": "ac_recoil_pad",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 70,
+    "rarity": "common",
+    "keep": false,
+    "desc": "塞在枪托后面的软垫。",
+    "effect": {
+      "recoil": -0.2
+    },
+    "effect_text": "后坐 -20%"
+  },
+  "ac_rangefinder": {
+    "name": "测距仪",
+    "en": "Rangefinder",
+    "type": "buff",
+    "icon": "ac_rangefinder",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 150,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "把远方看得更清楚一点。",
+    "effect": {
+      "vision": 0.2
+    },
+    "effect_text": "视野 +20%"
+  },
+  "ac_ballistic_panel": {
+    "name": "防弹板",
+    "en": "Ballistic Panel",
+    "type": "consumable",
+    "icon": "ac_ballistic_panel",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 150,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "比装甲板更薄，但聊胜于无。",
+    "use": {
+      "armor": 40
+    },
+    "use_text": "使用后护甲补充 40 点",
+    "weight": 1.0
+  },
+  "ac_combat_harness": {
+    "name": "战术背带",
+    "en": "Combat Harness",
+    "type": "buff",
+    "icon": "ac_combat_harness",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 110,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "把弹匣和枪背带固定在一起。",
+    "effect": {
+      "carry": 6
+    },
+    "effect_text": "负重上限 +6"
+  },
+  "stimulant": {
+    "name": "咖啡因片",
+    "en": "Caffeine Pills",
+    "type": "stim",
+    "icon": "ac_stimulant",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "value": 30,
+    "rarity": "common",
+    "keep": false,
+    "desc": "嚼碎后能短暂压住疲惫，但不能当饭吃。",
+    "use": {
+      "stamina": 65
+    },
+    "use_text": "恢复 65 体力",
+    "weight": 0.1
+  },
+  "w_machete": {
+    "name": "砍刀",
+    "en": "Machete",
+    "icon": "icon_melee_3",
+    "mask": [
+      "##"
+    ],
+    "value": 130,
+    "rarity": "common",
+    "desc": "刀背厚重，砍开挡路的感染者足够用了。",
+    "melee": {
+      "dmg": 30,
+      "range": 96,
+      "arc": 96.0,
+      "cd": 0.46,
+      "knock": 60.0,
+      "stamina": 7.0,
+      "blade": 180,
+      "sound": "melee_blade"
+    },
+    "type": "melee",
+    "shape": [
+      2,
+      1
+    ],
+    "keep": true,
+    "icon_rot": 0,
+    "weight": 1.6
+  },
+  "w_crowbar": {
+    "name": "撬棍",
+    "en": "Crowbar",
+    "icon": "icon_melee_2",
+    "mask": [
+      "##",
+      "#."
+    ],
+    "value": 320,
+    "rarity": "uncommon",
+    "desc": "既能撬门，也能把扑上来的脑袋敲偏。",
+    "melee": {
+      "dmg": 38,
+      "range": 98,
+      "arc": 100.0,
+      "cd": 0.47,
+      "knock": 70.0,
+      "stamina": 8.0,
+      "blade": -90,
+      "sound": "melee_blade"
+    },
+    "type": "melee",
+    "shape": [
+      2,
+      2
+    ],
+    "keep": true,
+    "icon_grid_fit": "mask_l",
+    "icon_rot": 0,
+    "weight": 2.64
+  },
+  "w_club": {
+    "name": "棍棒",
+    "en": "Club",
+    "icon": "icon_melee_1",
+    "mask": [
+      "###"
+    ],
+    "value": 130,
+    "rarity": "common",
+    "desc": "一截包了铁皮的木棍，挥起来范围很大。",
+    "melee": {
+      "dmg": 46,
+      "range": 118,
+      "arc": 62.0,
+      "cd": 0.7,
+      "knock": 170.0,
+      "stamina": 14.0,
+      "blade": 0,
+      "sound": "melee_blade"
+    },
+    "type": "melee",
+    "shape": [
+      3,
+      1
+    ],
+    "keep": true,
+    "icon_rot": 0,
+    "weight": 2.4
+  },
+  "w_chainsaw": {
+    "name": "电锯",
+    "en": "Chainsaw",
+    "icon": "icon_melee_5",
+    "mask": [
+      "####"
+    ],
+    "value": 820,
+    "rarity": "rare",
+    "desc": "油味很重，但靠近尸群时没人会嫌它吵。",
+    "melee": {
+      "dmg": 48,
+      "range": 92,
+      "arc": 105.0,
+      "cd": 0.5,
+      "knock": 45.0,
+      "stamina": 10.0,
+      "blade": 180,
+      "sound": "melee_hit"
+    },
+    "type": "melee",
+    "shape": [
+      4,
+      1
+    ],
+    "keep": true,
+    "icon_rot": 0,
+    "weight": 3.84
+  },
+  "ex_grenade": {
+    "name": "手榴弹",
+    "en": "Grenade",
+    "icon": "ex_grenade",
+    "mask": [
+      "##"
+    ],
+    "value": 95,
+    "rarity": "uncommon",
+    "desc": "拉环、抛出、卧倒。别在手里数秒。",
+    "explosive": {
+      "dmg": 85,
+      "radius": 150.0,
+      "fuse": 1.3,
+      "throw": 420.0,
+      "mode": "throw"
+    },
+    "use_text": "投掷 / 85 伤害 / 150 半径",
+    "type": "explosive",
+    "shape": [
+      2,
+      1
+    ],
+    "keep": false,
+    "weight": 0.7
+  },
+  "ex_pipe_bomb": {
+    "name": "管状炸弹",
+    "en": "Pipe Bomb",
+    "icon": "ex_pipe_bomb",
+    "mask": [
+      "###"
+    ],
+    "value": 110,
+    "rarity": "uncommon",
+    "desc": "自制引信不太稳，但爆炸范围够大。",
+    "explosive": {
+      "dmg": 95,
+      "radius": 135.0,
+      "fuse": 1.1,
+      "throw": 380.0,
+      "mode": "throw"
+    },
+    "use_text": "投掷 / 95 伤害 / 135 半径",
+    "type": "explosive",
+    "shape": [
+      3,
+      1
+    ],
+    "keep": false,
+    "weight": 0.5
+  },
+  "ex_dynamite": {
+    "name": "炸药",
+    "en": "Dynamite",
+    "icon": "ex_dynamite",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "value": 150,
+    "rarity": "rare",
+    "desc": "一捆老式炸药。引信很短，扔出去就跑。",
+    "explosive": {
+      "dmg": 120,
+      "radius": 190.0,
+      "fuse": 1.6,
+      "throw": 340.0,
+      "mode": "throw"
+    },
+    "use_text": "投掷 / 120 伤害 / 190 半径",
+    "type": "explosive",
+    "shape": [
+      2,
+      2
+    ],
+    "keep": false,
+    "weight": 1.5
+  },
+  "ex_claymore": {
+    "name": "阔剑地雷",
+    "en": "Claymore",
+    "icon": "ex_claymore",
+    "mask": [
+      "###",
+      "#.."
+    ],
+    "value": 130,
+    "rarity": "rare",
+    "desc": "布置后靠近的感染者会触发扇形爆炸。",
+    "explosive": {
+      "dmg": 110,
+      "radius": 160.0,
+      "fuse": 0.45,
+      "trigger": 78.0,
+      "mode": "claymore"
+    },
+    "use_text": "布置 / 110 伤害 / 160 半径",
+    "type": "explosive",
+    "shape": [
+      3,
+      2
+    ],
+    "keep": false,
+    "weight": 1.0
+  },
+  "uq_buddy_apron": {
+    "name": "厨房皮围裙",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_buddy_apron",
+    "value": 1240,
+    "desc": "巴迪的厨房皮围裙，油渍下是加厚的防护层。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 68,
+    "speed_mul": 0.94,
+    "weight": 5.0,
+    "effect": {
+      "melee_resist": 0.22
+    },
+    "effect_text": "敌方近战伤害 -22%",
+    "melee_resist": 0.22
+  },
+  "uq_buddy_mitt": {
+    "name": "铁隔热手套",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_buddy_mitt",
+    "value": 930,
+    "desc": "铁隔热手套，抓热锅也抓得住枪。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "dmg_melee": 0.15,
+      "ranged_resist": 0.1,
+      "armor": 20
+    },
+    "effect_text": "近战伤害 +15% / 远程伤害 -10% / 护甲 +20"
+  },
+  "uq_gordon_eod": {
+    "name": "排爆服",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_gordon_eod",
+    "value": 1500,
+    "desc": "戈登留下的排爆服，护甲特别耐用。",
+    "mask": [
+      "##",
+      "##",
+      "#."
+    ],
+    "shape": [
+      2,
+      3
+    ],
+    "armor": 120,
+    "speed_mul": 0.8,
+    "weight": 18.0,
+    "effect": {
+      "armor_save": 0.3
+    },
+    "effect_text": "护甲消耗 -30%",
+    "armor_save": 0.3
+  },
+  "uq_gordon_horn": {
+    "name": "火药角",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_gordon_horn",
+    "value": 970,
+    "desc": "旧式火药角，装填时让每一发都更扎实。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "dmg_shotgun": 0.3,
+      "recoil_shotgun": -0.18,
+      "speed": -0.03
+    },
+    "effect_text": "霰弹枪伤害 +30% / 霰弹枪后坐 -18% / 移速 -3%"
+  },
+  "uq_jay_jacket": {
+    "name": "铆钉机车夹克",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_jay_jacket",
+    "value": 1260,
+    "desc": "杰伊的铆钉机车夹克，轻便又耐磨。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 72,
+    "speed_mul": 0.97,
+    "weight": 6.0,
+    "effect": {
+      "dmg_melee": 0.15
+    },
+    "effect_text": "近战伤害 +15%",
+    "melee_dmg": 0.15
+  },
+  "uq_jay_mouthguard": {
+    "name": "护齿",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_jay_mouthguard",
+    "value": 910,
+    "desc": "护齿，咬紧牙关时手会更稳。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "dmg_melee": 0.3,
+      "armor": 12,
+      "speed": -0.05
+    },
+    "effect_text": "近战伤害 +30% / 护甲 +12 / 移速 -5%"
+  },
+  "uq_lucia_clip": {
+    "name": "弹匣并联夹",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_lucia_clip",
+    "value": 950,
+    "desc": "露西亚的弹匣并联夹，换弹更快。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "dmg_smg": 0.25,
+      "mag_smg": 0.15,
+      "spread": 0.08
+    },
+    "effect_text": "冲锋枪伤害 +25% / 冲锋枪弹匣 +15% / 散布 +8%"
+  },
+  "uq_lucia_runner": {
+    "name": "轻量跑者背心",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_lucia_runner",
+    "value": 1160,
+    "desc": "轻量跑者背心，几乎不拖慢脚步。",
+    "mask": [
+      "#",
+      "#"
+    ],
+    "shape": [
+      1,
+      2
+    ],
+    "armor": 52,
+    "speed_mul": 1.04,
+    "weight": 4.0,
+    "effect_text": "移速 +4%"
+  },
+  "uq_marcus_coat": {
+    "name": "防火外套",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_marcus_coat",
+    "value": 1290,
+    "desc": "马库斯的防火外套，烟火里也能保持行动。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 88,
+    "speed_mul": 0.92,
+    "weight": 8.0,
+    "effect": {
+      "melee_speed": 0.15
+    },
+    "effect_text": "近战攻击速度 +15%"
+  },
+  "uq_marcus_holder": {
+    "name": "斧头挂套",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_marcus_holder",
+    "value": 960,
+    "desc": "斧头挂套，让近战出手更顺。",
+    "mask": [
+      "#",
+      "#"
+    ],
+    "shape": [
+      1,
+      2
+    ],
+    "effect": {
+      "dmg_melee": 0.35
+    },
+    "effect_text": "近战伤害 +35%"
+  },
+  "uq_miyu_ampoule": {
+    "name": "强心剂安瓿",
+    "type": "med",
+    "rarity": "legendary",
+    "icon": "uq_miyu_ampoule",
+    "value": 1600,
+    "desc": "美优留给自己压箱底的最后一支强心剂。也会在有人倒下前替他们推上一管。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": null,
+    "effect_text": "濒死自动使用：回复 30 HP，移速 +100%，持续 3 秒",
+    "weight": 0.1,
+    "use": {
+      "heal": 30,
+      "speed": 2.0,
+      "duration": 3.0,
+      "auto_low": 0.2
+    },
+    "use_text": "直接使用：回复 30 HP，移速 +100%，持续 3 秒"
+  },
+  "uq_miyu_vest": {
+    "name": "救护背心",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_miyu_vest",
+    "value": 1150,
+    "desc": "美优的救护背心，轻便防护，并让所有治疗效果提高 35%。",
+    "mask": [
+      "##",
+      "#."
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 50,
+    "speed_mul": 0.96,
+    "heal_bonus": 0.35,
+    "weight": 5.0
+  },
+  "uq_nadia_ghillie": {
+    "name": "吉利服",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_nadia_ghillie",
+    "value": 1230,
+    "desc": "娜迪亚的吉利服，伪装比硬扛更重要。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 66,
+    "speed_mul": 0.99,
+    "weight": 9.0,
+    "effect": {
+      "noise": -0.38
+    },
+    "effect_text": "行走/奔跑噪音 -38%",
+    "noise_mul": 0.62
+  },
+  "uq_nadia_rangefinder": {
+    "name": "激光测距仪",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_nadia_rangefinder",
+    "value": 1020,
+    "desc": "激光测距仪，远距离交火的眼睛。",
+    "mask": [
+      "#",
+      "#"
+    ],
+    "shape": [
+      1,
+      2
+    ],
+    "effect": {
+      "dmg_sniper": 0.3,
+      "range_sniper": 0.15,
+      "reload_sniper": 0.12
+    },
+    "effect_text": "狙击枪伤害 +30% / 狙击枪射程 +15% / 狙击枪换弹 -12%"
+  },
+  "uq_rina_holster": {
+    "name": "枪手枪套",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_rina_holster",
+    "value": 990,
+    "desc": "莉娜的枪手枪套，拔枪与换弹都更快。",
+    "mask": [
+      "###"
+    ],
+    "shape": [
+      3,
+      1
+    ],
+    "effect": {
+      "reload_pistol": -0.3,
+      "dmg_pistol": 0.1,
+      "speed": -0.02
+    },
+    "effect_text": "手枪换弹 +30% / 手枪伤害 +10% / 移速 -2%"
+  },
+  "uq_rina_watch": {
+    "name": "快拔怀表",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_rina_watch",
+    "value": 980,
+    "desc": "快拔怀表，枪店女儿的计时习惯。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "rpm_pistol": 0.15,
+      "reload_pistol": -0.2,
+      "spread": -0.1
+    },
+    "effect_text": "手枪射速 +15% / 手枪换弹 +20% / 散布 -10%"
+  },
+  "uq_samuel_bombvest": {
+    "name": "防爆背心",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_samuel_bombvest",
+    "value": 1340,
+    "desc": "塞缪尔改装的防爆背心，能挡住破片。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 88,
+    "speed_mul": 0.85,
+    "weight": 14.0,
+    "explosive_resist": 0.35,
+    "effect": {
+      "explosive_resist": 0.35
+    },
+    "effect_text": "爆炸/自爆伤害 -35%"
+  },
+  "uq_samuel_cap": {
+    "name": "雷管盒",
+    "type": "buff",
+    "rarity": "epic",
+    "icon": "uq_samuel_cap",
+    "value": 1010,
+    "desc": "雷管盒，化学家的危险小工具。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": {
+      "explosive_dmg": 0.25,
+      "explosive_radius": 0.25
+    },
+    "effect_text": "爆炸物伤害 +25% / 爆炸范围 +25%"
+  },
+  "uq_victor_cigar": {
+    "name": "雪茄盒",
+    "type": "junk",
+    "rarity": "legendary",
+    "icon": "uq_victor_cigar",
+    "value": 2200,
+    "desc": "维克多从不缺一根好雪茄；这只空盒装着的更多是旧日排场。",
+    "mask": [
+      "##"
+    ],
+    "shape": [
+      2,
+      1
+    ],
+    "effect": null,
+    "effect_text": "稀有收集物",
+    "use": {
+      "speed": 0.2,
+      "duration": 600,
+      "stam": 0.2
+    },
+    "use_text": "使用后单局内移速 +20%、体力上限 +20%"
+  },
+  "uq_victor_suit": {
+    "name": "防弹西装",
+    "type": "armor",
+    "rarity": "epic",
+    "icon": "uq_victor_suit",
+    "value": 1280,
+    "desc": "防弹西装，动作明星的体面与保命。",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "shape": [
+      2,
+      2
+    ],
+    "armor": 76,
+    "speed_mul": 0.95,
+    "weight": 7.0,
+    "effect": {
+      "ranged_resist": 0.18
+    },
+    "effect_text": "远程/酸液伤害 -18%",
+    "ranged_resist": 0.18
+  },
+  "ac_quick_holster": {
+    "name": "快拔枪套",
+    "en": "快拔枪套",
+    "type": "buff",
+    "icon": "ac_quick_holster",
+    "mask": [
+      "#"
+    ],
+    "value": 180,
+    "rarity": "uncommon",
+    "effect": {
+      "reload_pistol": -0.22,
+      "rpm_pistol": 0.1
+    },
+    "effect_text": "手枪换弹 +22% / 手枪射速 +10%",
+    "desc": "枪套口松紧合适，拔枪时不会咬手。"
+  },
+  "ac_speed_loader": {
+    "name": "快速装弹器",
+    "en": "快速装弹器",
+    "type": "buff",
+    "icon": "ac_speed_loader",
+    "mask": [
+      "#.",
+      "##"
+    ],
+    "value": 260,
+    "rarity": "uncommon",
+    "effect": {
+      "reload_shotgun": -0.24,
+      "spread_shotgun": -0.05,
+      "rpm_shotgun": 0.08
+    },
+    "effect_text": "霰弹枪换弹 +24% / 霰弹枪散布 -5% / 霰弹枪射速 +8%",
+    "desc": "金属弹斗敲一下就落位，适合舍不得抬头的人。"
+  },
+  "ac_dual_holster": {
+    "name": "双枪套",
+    "en": "双枪套",
+    "type": "buff",
+    "icon": "ac_dual_holster",
+    "mask": [
+      "##"
+    ],
+    "value": 280,
+    "rarity": "uncommon",
+    "effect": {
+      "dmg_pistol": 0.12,
+      "reload_pistol": -0.1,
+      "rpm_pistol": 0.08
+    },
+    "effect_text": "手枪伤害 +12% / 手枪换弹 +10% / 手枪射速 +8%",
+    "desc": "两把枪都挂在顺手的位置，代价是肩膀更沉。"
+  },
+  "ac_kill_counter": {
+    "name": "击杀计数器",
+    "en": "击杀计数器",
+    "type": "buff",
+    "icon": "ac_kill_counter",
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 260,
+    "rarity": "uncommon",
+    "effect": {
+      "dmg_rifle": 0.1,
+      "recoil_rifle": -0.06
+    },
+    "effect_text": "步枪伤害 +10% / 步枪后坐 -6%",
+    "desc": "计数器只认步枪的枪口焰，其他都当噪音。"
+  },
+  "ac_brass_bag": {
+    "name": "弹壳回收袋",
+    "en": "弹壳回收袋",
+    "type": "buff",
+    "icon": "ac_brass_bag",
+    "mask": [
+      "#",
+      "#"
+    ],
+    "value": 220,
+    "rarity": "uncommon",
+    "effect": {
+      "mag_smg": 0.15,
+      "reload_smg": -0.05,
+      "rpm_smg": 0.1
+    },
+    "effect_text": "冲锋枪弹匣 +15% / 冲锋枪换弹 +5% / 冲锋枪射速 +10%",
+    "desc": "弹壳叮当作响，冲锋枪更容易把节奏续上。"
+  },
+  "uq_twin_fang": {
+    "name": "双牙",
+    "en": "Twin Fang",
+    "type": "weapon",
+    "icon": "uq_twin_fang",
+    "mask": [
+      "###",
+      "###"
+    ],
+    "value": 1500,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "一对定制双枪。近距离连续射击像两口同时咬合。",
+    "weapon": {
+      "dmg": 24,
+      "rpm": 520,
+      "mag": 20,
+      "reload": 1.5,
+      "spread": 1.6,
+      "pellets": 2,
+      "noise": 980,
+      "range": 980,
+      "crit": 0.2,
+      "recoil": 1.1,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.5,
+      "gun_w": 44.0,
+      "mags": 3,
+      "pierce": 1,
+      "class": "pistol"
+    },
+    "class": "pistol",
+    "gun_w": 44.0,
+    "gun_icon": "icon_handgun_1",
+    "weight": 5.04,
+    "effect_text": "一次射击双发"
+  },
+  "uq_chef_pan": {
+    "name": "主厨的平底锅",
+    "en": "Chef's Pan",
+    "type": "melee",
+    "icon": "uq_chef_pan",
+    "mask": [
+      "##",
+      "##",
+      "#."
+    ],
+    "value": 900,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "巴迪的平底锅。煎过蛋，也拍碎过脑袋。",
+    "melee": {
+      "dmg": 58,
+      "range": 104,
+      "arc": 105,
+      "knock": 180,
+      "stamina": 12,
+      "blade": 135,
+      "cd": 0.62,
+      "stun_chance": 0.3,
+      "stun_time": 1.2
+    },
+    "icon_rot": 0,
+    "weight": 5.2,
+    "effect_text": "命中时有 30% 概率使目标眩晕 1.2 秒"
+  },
+  "uq_barrage_vz": {
+    "name": "弹幕Vz",
+    "en": "Barrage Vz",
+    "type": "weapon",
+    "icon": "uq_barrage_vz",
+    "mask": [
+      "###",
+      ".#."
+    ],
+    "value": 1700,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "为压制走廊设计的连发武器，射速就是它的防具。",
+    "weapon": {
+      "dmg": 17,
+      "rpm": 980,
+      "mag": 45,
+      "reload": 1.8,
+      "spread": 4.2,
+      "pellets": 1,
+      "noise": 900,
+      "range": 1080,
+      "crit": 0.1,
+      "recoil": 0.9,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.5,
+      "gun_w": 60.0,
+      "mags": 4,
+      "pierce": 1,
+      "class": "smg",
+      "move_spread_mul": 0.3,
+      "sprint_spread_mul": 0.45
+    },
+    "class": "smg",
+    "gun_w": 60.0,
+    "face_left": true,
+    "weight": 4.48,
+    "effect_text": "移动/冲刺射击惩罚大幅降低"
+  },
+  "uq_tactical_ray": {
+    "name": "战术射线枪",
+    "en": "Tactical Ray",
+    "type": "weapon",
+    "icon": "uq_tactical_ray",
+    "mask": [
+      "####",
+      ".##."
+    ],
+    "value": 2400,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "娜迪亚改装的远程射线武器，射程极长，换弹很慢。",
+    "weapon": {
+      "dmg": 132,
+      "rpm": 42,
+      "mag": 5,
+      "reload": 3.0,
+      "spread": 0.32,
+      "pellets": 1,
+      "noise": 1500,
+      "range": 2000,
+      "crit": 0.35,
+      "recoil": 3.8,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.52,
+      "gun_w": 86.0,
+      "mags": 2,
+      "pierce": 3,
+      "class": "sniper",
+      "crosshair_bloom": 1.0,
+      "steady_crosshair_bloom": 0.1
+    },
+    "class": "sniper",
+    "gun_w": 86.0,
+    "face_left": true,
+    "weight": 16.8,
+    "effect_text": "静止时准星变化极低；移动时恢复正常扩散"
+  },
+  "uq_wild_hunt": {
+    "name": "荒野猎手",
+    "en": "Wild Hunt",
+    "type": "weapon",
+    "icon": "uq_wild_hunt",
+    "mask": [
+      "###",
+      "##."
+    ],
+    "value": 1600,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "戈登的狩猎霰弹枪，近距离的停止作用极强。",
+    "weapon": {
+      "dmg": 10,
+      "rpm": 80,
+      "mag": 7,
+      "reload": 2.4,
+      "spread": 8.0,
+      "pellets": 10,
+      "noise": 1250,
+      "range": 640,
+      "crit": 0.1,
+      "recoil": 3.0,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.5,
+      "gun_w": 46.0,
+      "mags": 3,
+      "knock": 130,
+      "class": "shotgun",
+      "stagger_time": 0.55
+    },
+    "class": "shotgun",
+    "gun_w": 46.0,
+    "weight": 10.5,
+    "effect_text": "强力硬直：命中会大幅击退并短暂硬直"
+  },
+  "uq_spike_bat": {
+    "name": "钉刺球棒",
+    "en": "Spike Bat",
+    "type": "melee",
+    "icon": "uq_spike_bat",
+    "mask": [
+      "#",
+      "#",
+      "#"
+    ],
+    "value": 950,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "杰伊的钉刺球棒。挥动范围不大，但每一下都够重。",
+    "melee": {
+      "dmg": 64,
+      "range": 114,
+      "arc": 78,
+      "knock": 300.0,
+      "stamina": 13,
+      "blade": -90,
+      "cd": 0.58
+    },
+    "icon_rot": 0,
+    "weight": 3.12,
+    "effect_text": "强力击退"
+  },
+  "uq_master_key": {
+    "name": "万能钥匙",
+    "en": "Master Key",
+    "type": "weapon",
+    "icon": "uq_master_key",
+    "mask": [
+      "###",
+      ".#."
+    ],
+    "value": 1300,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "马库斯的万能钥匙。它不开门，只负责让门后面安静下来。",
+    "weapon": {
+      "dmg": 14,
+      "rpm": 95,
+      "mag": 6,
+      "reload": 2.4,
+      "spread": 1.6,
+      "pellets": 9,
+      "noise": 1250,
+      "range": 760,
+      "crit": 0.12,
+      "recoil": 2.4,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.5,
+      "gun_w": 68.0,
+      "mags": 3,
+      "pierce": 1,
+      "class": "shotgun"
+    },
+    "class": "shotgun",
+    "gun_w": 68.0,
+    "face_left": true,
+    "weight": 8.4,
+    "effect_text": "霰弹扩散大幅减少"
+  },
+  "uq_scoped_carbine": {
+    "name": "双目瞄准镜卡宾枪",
+    "en": "Scoped Carbine",
+    "type": "weapon",
+    "icon": "uq_scoped_carbine",
+    "mask": [
+      "#.",
+      "##",
+      "#.",
+      "#."
+    ],
+    "value": 1900,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "露西亚的卡宾枪，中远距离点射非常稳定。",
+    "weapon": {
+      "dmg": 39,
+      "rpm": 420,
+      "mag": 25,
+      "reload": 2.0,
+      "spread": 1.2,
+      "pellets": 1,
+      "noise": 1200,
+      "range": 1450,
+      "crit": 0.24,
+      "recoil": 1.4,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.52,
+      "gun_w": 82.0,
+      "mags": 3,
+      "pierce": 2,
+      "class": "rifle",
+      "headshot_mult": 1.5
+    },
+    "class": "rifle",
+    "gun_w": 82.0,
+    "gun_rot": 1.5707963267948966,
+    "weight": 8.4,
+    "effect_text": "爆头伤害再 ×1.5"
+  },
+  "uq_luxury_jacket": {
+    "name": "高级夹克",
+    "en": "Luxury Jacket",
+    "type": "junk",
+    "icon": "uq_luxury_jacket",
+    "mask": [
+      "##",
+      "##"
+    ],
+    "value": 3600,
+    "rarity": "legendary",
+    "desc": "裁剪精良的高级夹克。挂在营地钩子上，比穿在身上更像一件战利品。",
+    "weight": 7.5,
+    "effect": null,
+    "effect_text": "稀有收集物"
+  },
+  "w_magnum": {
+    "name": "马格南",
+    "en": "Magnum",
+    "type": "weapon",
+    "icon": "icon_handgun_4",
+    "shape": [
+      2,
+      2
+    ],
+    "value": 380,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "大口径左轮。每一发都像踹门。",
+    "weapon": {
+      "dmg": 46,
+      "rpm": 150,
+      "mag": 6,
+      "reload": 2.4,
+      "spread": 1.3,
+      "pellets": 1,
+      "noise": 1050,
+      "range": 980,
+      "crit": 0.22,
+      "recoil": 2.4,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.38,
+      "gun_w": 50,
+      "mags": 3,
+      "crosshair_size": 1.0,
+      "crosshair_bloom": 1.7,
+      "class": "pistol"
+    },
+    "mask": [
+      "##",
+      "#."
+    ],
+    "weight": 2.16
+  },
+  "w_slug_cannon": {
+    "name": "独头弹炮",
+    "en": "Slug Cannon",
+    "type": "weapon",
+    "icon": "icon_shotgun_6",
+    "shape": [
+      4,
+      2
+    ],
+    "value": 600,
+    "rarity": "rare",
+    "keep": true,
+    "desc": "只装一发独头弹，但那一发能掀翻一头壮汉。",
+    "weapon": {
+      "dmg": 60,
+      "rpm": 58,
+      "mag": 4,
+      "reload": 2.9,
+      "spread": 2.2,
+      "pellets": 1,
+      "noise": 1500,
+      "range": 900,
+      "crit": 0.15,
+      "recoil": 3.2,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.52,
+      "gun_w": 84,
+      "mags": 3,
+      "knock": 180,
+      "crosshair_size": 1.1,
+      "crosshair_bloom": 1.8,
+      "class": "shotgun"
+    },
+    "mask": [
+      "####",
+      ".##."
+    ],
+    "weight": 10.8
+  },
+  "w_crossbow": {
+    "name": "弩",
+    "en": "Crossbow",
+    "type": "weapon",
+    "icon": "icon_rifle_1",
+    "shape": [
+      3,
+      2
+    ],
+    "value": 520,
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "几乎无声。箭矢钉进头骨的声音只有你听得到。",
+    "weapon": {
+      "dmg": 58,
+      "rpm": 42,
+      "mag": 1,
+      "reload": 1.6,
+      "spread": 0.6,
+      "pellets": 1,
+      "noise": 200,
+      "range": 820,
+      "crit": 0.3,
+      "recoil": 1.0,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.46,
+      "gun_w": 80,
+      "mags": 20,
+      "crosshair_size": 0.85,
+      "crosshair_bloom": 1.1,
+      "class": "sniper"
+    },
+    "mask": [
+      "#.#",
+      "###"
+    ],
+    "weight": 11.0
+  },
+  "w_railgun": {
+    "name": "轨道炮",
+    "en": "Railgun",
+    "type": "weapon",
+    "icon": "icon_rifle_8",
+    "shape": [
+      3,
+      2
+    ],
+    "value": 1400,
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "军方的原型武器。一条直线上的东西都会被串起来。",
+    "weapon": {
+      "dmg": 120,
+      "rpm": 30,
+      "mag": 3,
+      "reload": 2.6,
+      "spread": 0.2,
+      "pellets": 1,
+      "noise": 1600,
+      "range": 1900,
+      "crit": 0.25,
+      "recoil": 3.0,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.56,
+      "gun_w": 88,
+      "mags": 2,
+      "pierce": 3,
+      "crosshair_size": 0.8,
+      "crosshair_bloom": 1.0,
+      "class": "sniper",
+      "gun_rot": 1.5707963267948966
+    },
+    "mask": [
+      "#.#",
+      "###"
+    ],
+    "weight": 14.0
+  },
+  "w_vibro_blade": {
+    "name": "振动刃",
+    "en": "Vibro Blade",
+    "type": "melee",
+    "icon": "icon_melee_8",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 1200,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "高频振动的刀刃几乎不受到阻力。",
+    "melee": {
+      "dmg": 45,
+      "range": 96,
+      "arc": 98.0,
+      "cd": 0.36,
+      "knock": 70.0,
+      "stamina": 7.0,
+      "blade": 0,
+      "sound": "melee_blade"
+    },
+    "mask": [
+      "##"
+    ],
+    "icon_rot": 0,
+    "weight": 2.08
+  },
+  "w_heat_sword": {
+    "name": "热能剑",
+    "en": "Thermal Sword",
+    "type": "melee",
+    "icon": "icon_melee_7",
+    "shape": [
+      3,
+      1
+    ],
+    "value": 1200,
+    "rarity": "epic",
+    "keep": true,
+    "desc": "通红的刀身，切开感染者像切开黄油。",
+    "melee": {
+      "dmg": 96,
+      "range": 124,
+      "arc": 62.0,
+      "cd": 0.75,
+      "knock": 190.0,
+      "stamina": 16.0,
+      "blade": 0,
+      "sound": "melee_blade"
+    },
+    "mask": [
+      "###"
+    ],
+    "icon_rot": 0,
+    "weight": 3.12
+  },
+  "ar_boots": {
+    "name": "竞速靴",
+    "en": "Runner Boots",
+    "type": "armor",
+    "icon": "ar_boots",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 90,
+    "rarity": "common",
+    "keep": true,
+    "desc": "轻得几乎感觉不到。跑得快，活得久。",
+    "armor": 14,
+    "mask": [
+      "##"
+    ],
+    "speed_mul": 1.06,
+    "weight": 2.0
+  },
+  "ar_gloves": {
+    "name": "皮手套",
+    "en": "Leather Gloves",
+    "type": "armor",
+    "icon": "ar_gloves",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 110,
+    "rarity": "common",
+    "keep": true,
+    "desc": "耐磨的厚牛皮，挡不住子弹，挡得住抓咬。",
+    "armor": 20,
+    "mask": [
+      "##"
+    ],
+    "weight": 1.0,
+    "crit_bonus": 0.02,
+    "effect_text": "暴击率 +2%"
+  },
+  "ar_bandana": {
+    "name": "印花头巾",
+    "en": "Bandana",
+    "type": "armor",
+    "icon": "ar_bandana",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 60,
+    "rarity": "common",
+    "keep": true,
+    "desc": "遮住口鼻，多少挡点飞沫。心理安慰大于防护。",
+    "armor": 10,
+    "mask": [
+      "##"
+    ],
+    "weight": 0.8
+  },
+  "ar_supporter": {
+    "name": "战术护膝",
+    "en": "Knee Guards",
+    "type": "armor",
+    "icon": "ar_supporter",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 85,
+    "rarity": "common",
+    "keep": true,
+    "desc": "跪地射击时，膝盖会感谢你。",
+    "armor": 16,
+    "mask": [
+      "##"
+    ],
+    "weight": 2.0
+  },
+  "md_bandage": {
+    "name": "绷带",
+    "en": "Bandage",
+    "type": "med",
+    "icon": "ac_wrist_wrap",
+    "shape": [
+      1,
+      1
+    ],
+    "value": 18,
+    "rarity": "common",
+    "keep": true,
+    "desc": "卷得紧紧的绷带。",
+    "use": {
+      "heal": 15,
+      "heal_time": 1.0
+    },
+    "use_text": "1 秒内恢复 15 HP；受击或攻击会打断",
+    "mask": [
+      "#"
+    ],
+    "weight": 0.2
+  },
+  "ac_match_barrel": {
+    "name": "竞赛枪管",
+    "en": "Match Barrel",
+    "type": "buff",
+    "icon": "ac_match_barrel",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 180,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "手工研磨的枪管，弹道像用尺子画出来的。",
+    "effect": {
+      "range": 0.2,
+      "dmg": 0.04
+    },
+    "effect_text": "射程 +20% / 枪械伤害 +4%",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_short_barrel": {
+    "name": "短枪管",
+    "en": "Short Barrel",
+    "type": "buff",
+    "icon": "ac_short_barrel",
+    "shape": [
+      1,
+      2
+    ],
+    "value": 110,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "锯短的枪管。更猛，也更糙。",
+    "effect": {
+      "dmg": 0.1,
+      "range": -0.15
+    },
+    "effect_text": "枪械伤害 +10% / 射程 -15%",
+    "mask": [
+      "#",
+      "#"
+    ]
+  },
+  "ac_ap_round": {
+    "name": "穿甲弹",
+    "en": "AP Round",
+    "type": "buff",
+    "icon": "ac_ap_round",
+    "shape": [
+      1,
+      1
+    ],
+    "value": 130,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "钢芯弹头。专治穿得厚的。",
+    "effect": {
+      "pierce_chance": 0.15,
+      "dmg": -0.04
+    },
+    "effect_text": "15% 概率穿透 +1 / 枪械伤害 -4%",
+    "mask": [
+      "#"
+    ]
+  },
+  "ac_hotload_mag": {
+    "name": "强装弹匣",
+    "en": "Hotloaded Mag",
+    "type": "buff",
+    "icon": "ac_hotload_mag",
+    "shape": [
+      1,
+      3
+    ],
+    "value": 150,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "超装药的子弹。更猛，也更短命。",
+    "effect": {
+      "dmg": 0.15,
+      "mag": -0.15
+    },
+    "effect_text": "枪械伤害 +15% / 弹匣 -15%",
+    "mask": [
+      "#",
+      "#",
+      "#"
+    ]
+  },
+  "ac_incendiary_mag": {
+    "name": "燃烧弹弹匣",
+    "en": "Incendiary Mag",
+    "type": "buff",
+    "icon": "ac_incendiary_mag",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 170,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "每一发都拖着一线火。",
+    "effect": {
+      "dmg": 0.12
+    },
+    "effect_text": "枪械伤害 +12%",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_shot_counter": {
+    "name": "射击计数器",
+    "en": "Shot Counter",
+    "type": "buff",
+    "icon": "ac_shot_counter",
+    "shape": [
+      1,
+      1
+    ],
+    "value": 90,
+    "rarity": "common",
+    "keep": false,
+    "desc": "滴滴声提醒你节奏。不知不觉就稳了。",
+    "effect": {
+      "recoil": -0.15
+    },
+    "effect_text": "后坐 -15%",
+    "mask": [
+      "#"
+    ]
+  },
+  "ac_tactical_belt": {
+    "name": "战术腰带",
+    "en": "Tactical Belt",
+    "type": "buff",
+    "icon": "ac_tactical_belt",
+    "shape": [
+      1,
+      2
+    ],
+    "value": 120,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "一切都在触手可及的位置。",
+    "effect": {
+      "stam": 0.15
+    },
+    "effect_text": "体力 +15%",
+    "mask": [
+      "#",
+      "#"
+    ]
+  },
+  "ac_boot_spikes": {
+    "name": "靴钉",
+    "en": "Boot Spikes",
+    "type": "buff",
+    "icon": "ac_boot_spikes",
+    "shape": [
+      1,
+      1
+    ],
+    "value": 95,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "钉在靴底的钢钉，碎石路如履平地。",
+    "effect": {
+      "speed": 0.04
+    },
+    "effect_text": "移速 +4%",
+    "mask": [
+      "#"
+    ]
+  },
+  "ac_fire_helmet": {
+    "name": "消防头盔",
+    "en": "Fire Helmet",
+    "type": "buff",
+    "icon": "ac_fire_helmet",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 130,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "掉下来的东西都得先过它这一关。",
+    "effect": {
+      "armor": 15
+    },
+    "effect_text": "护甲 +15",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_riot_shield": {
+    "name": "防暴盾",
+    "en": "Riot Shield",
+    "type": "buff",
+    "icon": "ac_riot_shield",
+    "shape": [
+      3,
+      1
+    ],
+    "value": 220,
+    "rarity": "rare",
+    "keep": false,
+    "desc": "又厚又沉。挡得住拳头，拖慢脚步。",
+    "effect": {
+      "armor": 40,
+      "speed": -0.08
+    },
+    "effect_text": "护甲 +40 / 移速 -8%",
+    "mask": [
+      "###"
+    ]
+  },
+  "ac_big_whetstone": {
+    "name": "大型磨刀石",
+    "en": "Whetstone",
+    "type": "buff",
+    "icon": "ac_big_whetstone",
+    "shape": [
+      3,
+      1
+    ],
+    "value": 140,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "磨过的刀能刮下胡子，也能刮开别的。",
+    "effect": {
+      "dmg_melee": 0.25
+    },
+    "effect_text": "近战伤害 +25%",
+    "mask": [
+      "###"
+    ]
+  },
+  "ac_quick_sheath": {
+    "name": "快拔刀鞘",
+    "en": "Quick Sheath",
+    "type": "buff",
+    "icon": "ac_quick_sheath",
+    "shape": [
+      1,
+      2
+    ],
+    "value": 110,
+    "rarity": "common",
+    "keep": false,
+    "desc": "拔刀、收刀、换弹，都快那么一拍。",
+    "effect": {
+      "melee_speed": 0.18
+    },
+    "effect_text": "近战攻速 +18%",
+    "mask": [
+      "#",
+      "#"
+    ]
+  },
+  "ac_shooting_gloves": {
+    "name": "射击手套",
+    "en": "Shooting Gloves",
+    "type": "buff",
+    "icon": "ac_shooting_gloves",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 140,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "指尖露出来的皮手套，扣扳机像长在手上。",
+    "effect": {
+      "recoil": -0.12,
+      "spread": -0.06
+    },
+    "effect_text": "后坐 -12% / 散布 -6%",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_nitrate_jar": {
+    "name": "硝酸盐罐",
+    "en": "Nitrate Jar",
+    "type": "junk",
+    "icon": "ac_nitrate_jar",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 55,
+    "rarity": "common",
+    "keep": false,
+    "desc": "受潮结块的硝石。商人按罐收。",
+    "effect_text": "杂物",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_powder_can": {
+    "name": "火药罐",
+    "en": "Powder Can",
+    "type": "junk",
+    "icon": "ac_powder_can",
+    "shape": [
+      2,
+      1
+    ],
+    "value": 65,
+    "rarity": "common",
+    "keep": false,
+    "desc": "密封还算完好的黑火药。别摔。",
+    "effect_text": "杂物",
+    "mask": [
+      "##"
+    ]
+  },
+  "ac_drain_rack": {
+    "name": "金属沥水架",
+    "en": "Drain Rack",
+    "type": "junk",
+    "icon": "ac_drain_rack",
+    "shape": [
+      1,
+      3
+    ],
+    "value": 80,
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "厨房废品。占有格子的废品。",
+    "effect_text": "杂物",
+    "mask": [
+      "#",
+      "#",
+      "#"
+    ]
+  },
+  "ac_barbed_wire": {
+    "name": "带刺铁丝",
+    "en": "Barbed Wire",
+    "icon": "ac_barbed_wire",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "一卷锈迹斑斑的铁丝网，也许能卖个废铁价。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 30
+  },
+  "ac_bloody_bandana": {
+    "name": "破旧头巾",
+    "en": "Worn Bandana",
+    "icon": "ac_bloody_bandana",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "#.",
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "破旧头巾。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_breaching_round": {
+    "name": "破门弹",
+    "en": "Breaching Round",
+    "icon": "ac_breaching_round",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "破门弹。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_chain_belt": {
+    "name": "链条腰带",
+    "en": "Chain Belt",
+    "icon": "ac_chain_belt",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "链条腰带。",
+    "effect_text": "体力上限 +10%",
+    "type": "buff",
+    "effect": {
+      "stam": 0.1
+    },
+    "value": 60
+  },
+  "ac_e_detonator": {
+    "name": "电子雷管",
+    "en": "Electronic Detonator",
+    "icon": "ac_e_detonator",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "电子雷管。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_fuse_cord": {
+    "name": "导火索",
+    "en": "Fuse Cord",
+    "icon": "ac_fuse_cord",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "受潮了一小段，但大部分还能用。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 25
+  },
+  "ac_hand_siren": {
+    "name": "手持警报器",
+    "en": "Handheld Siren",
+    "icon": "ac_hand_siren",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      ".#.",
+      "###"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "手持警报器。",
+    "effect_text": "护甲 +5 / 噪音 -15%",
+    "type": "buff",
+    "effect": {
+      "armor": 5,
+      "noise_mul": 0.85
+    },
+    "value": 60
+  },
+  "ac_iron_apron": {
+    "name": "铁板围裙",
+    "en": "Iron Plate Apron",
+    "icon": "ac_iron_apron",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "##"
+    ],
+    "rarity": "rare",
+    "keep": false,
+    "desc": "铁板围裙。又重又硬，但确实扛揍。",
+    "effect_text": "护甲 +50%",
+    "type": "buff",
+    "effect": {
+      "armor_pct": 0.5
+    },
+    "value": 160
+  },
+  "ac_knuckle_wrap": {
+    "name": "强力绷带",
+    "en": "Power Bandage",
+    "icon": "ac_knuckle_wrap",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "加厚加宽的强力绷带，包扎又快又稳。",
+    "type": "med",
+    "value": 90,
+    "use": {
+      "heal": 40,
+      "heal_time": 2.0
+    },
+    "use_text": "2 秒内恢复 40 HP；受击或攻击会打断",
+    "weight": 0.5
+  },
+  "ac_light_chest_rig": {
+    "name": "轻型胸挂",
+    "en": "Light Chest Rig",
+    "icon": "ac_light_chest_rig",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "#.",
+      "##"
+    ],
+    "rarity": "rare",
+    "keep": false,
+    "desc": "轻型胸挂。多几个兜，就能多背点东西。",
+    "effect_text": "负重上限 +10",
+    "type": "buff",
+    "effect": {
+      "carry": 10.0
+    },
+    "value": 180
+  },
+  "ac_mag_belt": {
+    "name": "弹匣腰带",
+    "en": "Magazine Belt",
+    "icon": "ac_mag_belt",
+    "shape": [
+      1,
+      3
+    ],
+    "mask": [
+      "#",
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "弹匣腰带。",
+    "effect_text": "弹匣 +10%",
+    "type": "buff",
+    "effect": {
+      "mag": 0.1
+    },
+    "value": 60
+  },
+  "ac_maint_mat": {
+    "name": "保养垫",
+    "en": "Maintenance Mat",
+    "icon": "ac_maint_mat",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      ".#.",
+      "###"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "保养垫。",
+    "effect_text": "后坐 -8%",
+    "type": "buff",
+    "effect": {
+      "recoil": -0.08
+    },
+    "value": 60
+  },
+  "ac_pot_holder": {
+    "name": "隔热手套",
+    "en": "Pot Holder",
+    "icon": "ac_pot_holder",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "隔热手套。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_protect_gloves": {
+    "name": "防护手套",
+    "en": "Protective Gloves",
+    "icon": "ac_protect_gloves",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "防护手套。",
+    "effect_text": "护甲 +8",
+    "type": "buff",
+    "effect": {
+      "armor": 8
+    },
+    "value": 60
+  },
+  "ac_quickdraw_strap": {
+    "name": "快拔背带",
+    "en": "Quick-Draw Strap",
+    "icon": "ac_quickdraw_strap",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "快拔背带。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_reagent_case": {
+    "name": "试剂盒",
+    "en": "Reagent Case",
+    "icon": "ac_reagent_case",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "里面的试剂大多失效了，瓶子本身值点钱。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 90
+  },
+  "ac_reagent_pouch": {
+    "name": "试剂袋",
+    "en": "Reagent Pouch",
+    "icon": "ac_reagent_pouch",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "鼓鼓囊囊一小袋玻璃管。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 35
+  },
+  "ac_reinforced_buckle": {
+    "name": "加固扣具",
+    "en": "Reinforced Buckle",
+    "icon": "ac_reinforced_buckle",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "加固扣具。",
+    "effect_text": "后坐 -8%",
+    "type": "buff",
+    "effect": {
+      "recoil": -0.08
+    },
+    "value": 60
+  },
+  "ac_rescue_chain": {
+    "name": "救援链",
+    "en": "Rescue Chain",
+    "icon": "ac_rescue_chain",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "救援链。",
+    "effect_text": "近战伤害 +8%",
+    "type": "buff",
+    "effect": {
+      "dmg_melee": 0.08
+    },
+    "value": 60
+  },
+  "ac_rescue_harness": {
+    "name": "救援安全带",
+    "en": "Rescue Harness",
+    "icon": "ac_rescue_harness",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "救援安全带。",
+    "effect_text": "枪械伤害 +3%",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.03
+    },
+    "value": 60
+  },
+  "ac_rescue_light": {
+    "name": "救援灯",
+    "en": "Rescue Light",
+    "icon": "ac_rescue_light",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "救援灯。",
+    "effect_text": "护甲 +5 / 噪音 -15%",
+    "type": "buff",
+    "effect": {
+      "armor": 5,
+      "noise_mul": 0.85
+    },
+    "value": 60
+  },
+  "ac_sandbag": {
+    "name": "沙袋",
+    "en": "Sandbag",
+    "icon": "ac_sandbag",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "##"
+    ],
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "沙袋。防汛用的老物件，营地收来还能卖个价。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 60
+  },
+  "ac_shooting_goggles": {
+    "name": "射击护目镜",
+    "en": "Shooting Goggles",
+    "icon": "ac_shooting_goggles",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "##.",
+      ".##"
+    ],
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "射击护目镜。看得清，才打得准。",
+    "effect_text": "暴击率 +9%",
+    "type": "buff",
+    "effect": {
+      "crit": 0.09
+    },
+    "value": 200
+  },
+  "ac_shoulder_guard": {
+    "name": "护肩",
+    "en": "Shoulder Guard",
+    "icon": "ac_shoulder_guard",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "护肩。",
+    "effect_text": "护甲 +8",
+    "type": "buff",
+    "effect": {
+      "armor": 8
+    },
+    "value": 60
+  },
+  "ac_spare_mag_set": {
+    "name": "备用弹匣组",
+    "en": "Spare Magazine Set",
+    "icon": "ac_spare_mag_set",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "#.",
+      "##"
+    ],
+    "rarity": "rare",
+    "keep": false,
+    "desc": "备用弹匣组。",
+    "effect_text": "备用弹匣 +2",
+    "type": "buff",
+    "effect": {
+      "mags": 2
+    },
+    "value": 60
+  },
+  "ac_spike_brace": {
+    "name": "一捆钉子",
+    "en": "Bundle of Nails",
+    "icon": "ac_spike_brace",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "从工地上扒下来的钉子，捆得很整齐。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 25
+  },
+  "ac_spike_guard": {
+    "name": "尖刺护具",
+    "en": "Spike Guard",
+    "icon": "ac_spike_guard",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "尖刺护具。",
+    "effect_text": "护甲 +8",
+    "type": "buff",
+    "effect": {
+      "armor": 8
+    },
+    "value": 60
+  },
+  "ac_start_timer": {
+    "name": "秒表",
+    "en": "Stopwatch",
+    "icon": "ac_start_timer",
+    "shape": [
+      1,
+      2
+    ],
+    "mask": [
+      "#",
+      "#"
+    ],
+    "rarity": "uncommon",
+    "keep": false,
+    "desc": "还能走，但没人知道它准不准。",
+    "effect_text": "",
+    "type": "junk",
+    "value": 70
+  },
+  "ac_tactical_goggles": {
+    "name": "战术护目镜",
+    "en": "Tactical Goggles",
+    "icon": "ac_tactical_goggles",
+    "shape": [
+      3,
+      1
+    ],
+    "mask": [
+      "###"
+    ],
+    "rarity": "rare",
+    "keep": false,
+    "desc": "战术护目镜。带测距刻度，专为老练的射手准备。",
+    "effect_text": "暴击率 +7%",
+    "type": "buff",
+    "effect": {
+      "crit": 0.07
+    },
+    "value": 320
+  },
+  "ac_tenderizer_mitt": {
+    "name": "松肉锤",
+    "en": "Meat Mallet",
+    "icon": "ac_tenderizer_mitt",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "松肉锤。",
+    "effect_text": "近战伤害 +8%",
+    "type": "buff",
+    "effect": {
+      "dmg_melee": 0.08
+    },
+    "value": 60
+  },
+  "ac_weapon_cleaner": {
+    "name": "武器清洁剂",
+    "en": "Weapon Cleaner",
+    "icon": "ac_weapon_cleaner",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "rare",
+    "keep": false,
+    "desc": "养护良好的武器，出手的手感都不一样。",
+    "effect_text": "全伤害 +10%（枪械/近战）",
+    "type": "buff",
+    "effect": {
+      "dmg": 0.1,
+      "dmg_melee": 0.1
+    },
+    "value": 160
+  },
+  "am_ammo_small": {
+    "name": "扩容弹匣",
+    "en": "Extended Magazine",
+    "icon": "am_ammo_small",
+    "shape": [
+      1,
+      1
+    ],
+    "mask": [
+      "#"
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "扩容弹匣。稍微多塞几发。",
+    "effect_text": "弹匣 +10%",
+    "type": "buff",
+    "effect": {
+      "mag": 0.1
+    },
+    "value": 140
+  },
+  "ex_rocket_launcher": {
+    "name": "火箭筒",
+    "en": "Rocket Launcher",
+    "icon": "ex_rocket_launcher",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "..#."
+    ],
+    "rarity": "common",
+    "keep": false,
+    "desc": "火箭筒。",
+    "effect_text": "",
+    "type": "explosive",
+    "explosive": {
+      "dmg": 80,
+      "radius": 150.0,
+      "fuse": 1.3,
+      "throw": 420.0,
+      "mode": "throw"
+    },
+    "use_text": "投掷 / 80 伤害 / 150 半径",
+    "value": 90
+  },
+  "uq_grenade_launcher": {
+    "name": "榴弹发射器",
+    "en": "Grenade Launcher",
+    "icon": "uq_grenade_launcher",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      ".##"
+    ],
+    "rarity": "legendary",
+    "keep": true,
+    "desc": "单兵榴弹发射器，弹着点就是一片火海。别贴脸开火。",
+    "effect_text": "",
+    "type": "weapon",
+    "value": 2600,
+    "weapon": {
+      "dmg": 30,
+      "rpm": 45,
+      "mag": 4,
+      "reload": 3.4,
+      "spread": 1.0,
+      "pellets": 1,
+      "noise": 1500,
+      "range": 900,
+      "crit": 0.05,
+      "recoil": 3.0,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.52,
+      "gun_w": 86,
+      "mags": 2,
+      "class": "rifle",
+      "explosive": {
+        "dmg": 90,
+        "radius": 150
+      }
+    },
+    "weight": 8.4
+  },
+  "w_antimateriel_pistol": {
+    "name": "反器材手枪",
+    "en": "Anti-Materiel Pistol",
+    "icon": "icon_handgun_7",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      "#.."
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "把反器材步枪截短到手的疯狂产物，能掀翻掩体后面的东西。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 62,
+      "rpm": 80,
+      "mag": 5,
+      "reload": 2.8,
+      "spread": 0.6,
+      "pellets": 1,
+      "noise": 1600,
+      "range": 1100,
+      "crit": 0.25,
+      "recoil": 4.5,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.5,
+      "gun_w": 84,
+      "mags": 2,
+      "class": "pistol",
+      "pierce": 2
+    },
+    "value": 1100,
+    "weight": 3.12
+  },
+  "w_auto_pistol": {
+    "name": "自动手枪",
+    "en": "Auto Pistol",
+    "icon": "icon_handgun_5",
+    "shape": [
+      2,
+      1
+    ],
+    "mask": [
+      "##"
+    ],
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "全自动手枪，泼水一样倾泻弹匣。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 10,
+      "rpm": 780,
+      "mag": 20,
+      "reload": 1.7,
+      "spread": 3.6,
+      "pellets": 1,
+      "noise": 800,
+      "range": 680,
+      "crit": 0.06,
+      "recoil": 1.0,
+      "auto": true,
+      "sound": "gun_handgun",
+      "gun_scale": 0.38,
+      "gun_w": 58,
+      "mags": 4,
+      "class": "pistol"
+    },
+    "value": 430,
+    "weight": 1.32
+  },
+  "w_axe": {
+    "name": "斧头",
+    "en": "Axe",
+    "icon": "icon_melee_4",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      ".#."
+    ],
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "消防斧，劈头盖脸就是一下。",
+    "effect_text": "",
+    "type": "melee",
+    "value": 320,
+    "weight": 3.52,
+    "melee": {
+      "dmg": 55,
+      "range": 120,
+      "arc": 60.0,
+      "cd": 0.68,
+      "knock": 180.0,
+      "stamina": 15.0,
+      "blade": -90,
+      "sound": "melee_blade"
+    }
+  },
+  "w_em_hammer": {
+    "name": "电磁锤",
+    "en": "EM Hammer",
+    "icon": "icon_melee_6",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "##"
+    ],
+    "rarity": "rare",
+    "keep": true,
+    "desc": "通电的战锤，砸中就是一记闷雷。",
+    "effect_text": "",
+    "type": "melee",
+    "value": 820,
+    "weight": 3.84,
+    "melee": {
+      "dmg": 78,
+      "range": 122,
+      "arc": 58.0,
+      "cd": 0.76,
+      "knock": 200.0,
+      "stamina": 18.0,
+      "blade": -90,
+      "sound": "melee_blade"
+    }
+  },
+  "w_em_mg": {
+    "name": "电磁机枪",
+    "en": "EM Machine Gun",
+    "icon": "icon_smg_8",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      "..#"
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "电磁加速的机枪，子弹又轻又快，几乎听不见枪声。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 11,
+      "rpm": 900,
+      "mag": 60,
+      "reload": 3.2,
+      "spread": 3.2,
+      "pellets": 1,
+      "noise": 320,
+      "range": 850,
+      "crit": 0.06,
+      "recoil": 1.2,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.44,
+      "gun_w": 72,
+      "mags": 3,
+      "class": "smg",
+      "pierce": 1
+    },
+    "value": 1700,
+    "weight": 4.16
+  },
+  "w_enhanced_pistol": {
+    "name": "强化手枪",
+    "en": "Enhanced Pistol",
+    "icon": "icon_handgun_6",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "#."
+    ],
+    "rarity": "rare",
+    "keep": true,
+    "desc": "改膛强化过的手枪，单发又准又狠。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 26,
+      "rpm": 340,
+      "mag": 12,
+      "reload": 1.8,
+      "spread": 1.2,
+      "pellets": 1,
+      "noise": 900,
+      "range": 900,
+      "crit": 0.2,
+      "recoil": 1.6,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.4,
+      "gun_w": 62,
+      "mags": 4,
+      "class": "pistol"
+    },
+    "value": 620,
+    "weight": 2.16
+  },
+  "w_flamethrower": {
+    "name": "火焰喷射器",
+    "en": "Flamethrower",
+    "icon": "icon_shotgun_7",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      "##."
+    ],
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "喷出成片火舌，近距离撕碎一切。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 2,
+      "pellets": 12,
+      "mag": 40,
+      "rpm": 620,
+      "auto": true,
+      "reload": 2.4,
+      "spread": 8.0,
+      "noise": 800,
+      "range": 430,
+      "crit": 0.05,
+      "recoil": 1.0,
+      "mags": 4,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.45,
+      "gun_w": 70,
+      "class": "shotgun"
+    },
+    "value": 520,
+    "weight": 8.25
+  },
+  "w_heat_ray": {
+    "name": "热线炮",
+    "en": "Heat Ray Cannon",
+    "icon": "icon_shotgun_8",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "##.."
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "军用热线炮，把火焰喷射器的理念推到极致。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 3,
+      "pellets": 12,
+      "mag": 50,
+      "rpm": 620,
+      "auto": true,
+      "reload": 2.6,
+      "spread": 7.0,
+      "noise": 860,
+      "range": 520,
+      "crit": 0.08,
+      "recoil": 1.1,
+      "mags": 4,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.5,
+      "gun_w": 78,
+      "class": "shotgun"
+    },
+    "value": 1150,
+    "weight": 11.7
+  },
+  "w_heavy_pistol": {
+    "name": "大型手枪",
+    "en": "Heavy Pistol",
+    "icon": "icon_handgun_3",
+    "shape": [
+      2,
+      2
+    ],
+    "mask": [
+      "##",
+      "#."
+    ],
+    "rarity": "rare",
+    "keep": true,
+    "desc": "大口径重枪管手枪，一发一个窟窿。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 40,
+      "rpm": 150,
+      "mag": 7,
+      "reload": 2.2,
+      "spread": 1.6,
+      "pellets": 1,
+      "noise": 1350,
+      "range": 950,
+      "crit": 0.12,
+      "recoil": 3.4,
+      "auto": false,
+      "sound": "gun_handgun",
+      "gun_scale": 0.46,
+      "gun_w": 74,
+      "mags": 3,
+      "class": "pistol",
+      "pierce": 1
+    },
+    "value": 760,
+    "weight": 2.16
+  },
+  "w_laser": {
+    "name": "激光枪",
+    "en": "Laser",
+    "icon": "icon_rifle_7",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      ".##."
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "定向能武器，光速命中，唯一的声音是靶子烧焦的噼啪声。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 18,
+      "rpm": 720,
+      "mag": 45,
+      "reload": 2.2,
+      "spread": 0.4,
+      "pellets": 1,
+      "noise": 350,
+      "range": 1400,
+      "crit": 0.1,
+      "recoil": 0.9,
+      "auto": true,
+      "sound": "gun_rifle",
+      "gun_scale": 0.48,
+      "gun_w": 80,
+      "mags": 3,
+      "class": "rifle"
+    },
+    "value": 1650,
+    "weight": 9.36
+  },
+  "w_mg": {
+    "name": "机枪",
+    "en": "Machine Gun",
+    "icon": "icon_smg_6",
+    "shape": [
+      3,
+      2
+    ],
+    "mask": [
+      "###",
+      ".#."
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "弹链供弹的机枪，扣住扳机就是一道火墙。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 14,
+      "rpm": 1000,
+      "mag": 75,
+      "reload": 4.0,
+      "spread": 4.2,
+      "pellets": 1,
+      "noise": 1150,
+      "range": 900,
+      "crit": 0.08,
+      "recoil": 2.2,
+      "auto": true,
+      "sound": "gun_smg",
+      "gun_scale": 0.46,
+      "gun_w": 78,
+      "mags": 2,
+      "class": "smg"
+    },
+    "value": 1250,
+    "weight": 3.84
+  },
+  "w_pierce_cannon": {
+    "name": "穿透炮",
+    "en": "Pierce Cannon",
+    "icon": "icon_rifle_6",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "##.."
+    ],
+    "rarity": "epic",
+    "keep": true,
+    "desc": "为穿透而生的巨炮，掩体在它面前毫无意义。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 150,
+      "pellets": 1,
+      "mag": 3,
+      "rpm": 26,
+      "auto": false,
+      "reload": 3.0,
+      "spread": 0.1,
+      "noise": 1700,
+      "range": 1800,
+      "crit": 0.3,
+      "recoil": 4.0,
+      "pierce": 4,
+      "mags": 2,
+      "sound": "gun_rifle",
+      "gun_scale": 0.56,
+      "gun_w": 88,
+      "class": "sniper"
+    },
+    "value": 1500,
+    "weight": 15.6
+  },
+  "w_rifle": {
+    "name": "步枪",
+    "en": "Rifle",
+    "icon": "icon_rifle_2",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "##.."
+    ],
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "制式半自动步枪，结实、耐用、指哪打哪。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 30,
+      "rpm": 260,
+      "mag": 20,
+      "reload": 2.3,
+      "spread": 1.0,
+      "pellets": 1,
+      "noise": 1250,
+      "range": 1300,
+      "crit": 0.12,
+      "recoil": 2.0,
+      "auto": false,
+      "sound": "gun_rifle",
+      "gun_scale": 0.5,
+      "gun_w": 84,
+      "mags": 4,
+      "class": "rifle",
+      "pierce": 1
+    },
+    "value": 620,
+    "weight": 7.92
+  },
+  "w_shotgun": {
+    "name": "霰弹枪",
+    "en": "Shotgun",
+    "icon": "icon_shotgun_2",
+    "shape": [
+      4,
+      2
+    ],
+    "mask": [
+      "####",
+      "#..."
+    ],
+    "rarity": "uncommon",
+    "keep": true,
+    "desc": "泵动霰弹枪，进屋清层的标准答案。",
+    "effect_text": "",
+    "type": "weapon",
+    "weapon": {
+      "dmg": 12,
+      "rpm": 78,
+      "mag": 6,
+      "reload": 2.7,
+      "spread": 8.0,
+      "pellets": 6,
+      "noise": 1400,
+      "range": 680,
+      "crit": 0.08,
+      "recoil": 3.0,
+      "auto": false,
+      "sound": "gun_shotgun",
+      "gun_scale": 0.44,
+      "gun_w": 76,
+      "mags": 4,
+      "class": "shotgun",
+      "knock": 90
+    },
+    "value": 560,
+    "weight": 8.25
+  }
+}
